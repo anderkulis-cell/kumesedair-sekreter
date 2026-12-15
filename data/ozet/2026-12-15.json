@@ -1,0 +1,132 @@
+{
+  "tarih": "2026-12-15",
+  "model": "gemini-3.8-flash",
+  "adaylar": [
+    {
+      "baslik": "Komşudan Tavuk Alırken İki Kez Düşünün: Yalancı Tavuk Vebası ve Kümese Hastalık Sokmama Yolları",
+      "neden_simdi": "Karadeniz bölgesinde (Ordu Kabataş ve Giresun çevresi) Yalancı Tavuk Vebası gerekçesiyle tavuk ve yumurta alım-satımına yasak getirildi ve Sakarya'da tavuk ölümleri haberlere yansıdı.",
+      "nis_uyumu": 10,
+      "talep_isareti": "Haberler: Kabataş'ta ve Giresun'da Yalancı Tavuk Vebası alarmları; Arama önerileri: 'tavuk hastalığı' (19), 'tavuklar neden ölür' (16)",
+      "hassas": true,
+      "ozet": [
+        "Ordu Kabataş ilçesinde Yalancı Tavuk Vebası sebebiyle kanatlı hayvan ve yumurta satışına kısıtlama getirildi.",
+        "Bölgedeki ölüm ve salgın riski komşu illerde de hareketliliğin denetlenmesine yol açtı.",
+        "Salgın dönemlerinde dışarıdan pazardan veya belgesiz kaynaktan kümese yeni tavuk sokulmaması hayati önem taşır."
+      ],
+      "onerilen_aci": "Hastalık teşhisi ve ilaç ismi vermeden; pazardan kontrolsüz tavuk almanın riskleri, kümese yeni hayvan sokarken karantina kuralı ve resmi ilçe tarım uyarılarına uyulmasının önemi samimi bir dille anlatılmalı.",
+      "kontrol_et": [
+        "Kabataş'taki kısıtlamanın güncel kapsamı ve İlçe Tarım Müdürlüğü'nün resmi tedbir duyuruları.",
+        "Sakarya'daki tavuk ölümlerinin resmi laboratuvar sonucu."
+      ],
+      "arama_ifadeleri": [
+        "tavuk hastalığı",
+        "yalancı tavuk vebası nedir",
+        "tavuklar neden ölür",
+        "kümeste karantina nasıl yapılır"
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Kabataş’ta Tavuk ve Yumurta Satışına Hastalık Nedeniyle Yasak Getirildi - Ordu Yeni Dönem Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON1k4ZzYwOVpEWUNtMGdob1FHVldiSVdmbmpxWWZjZVNrZ2dveFlzUllrNWFuV1FDUnZmQTc4U2NLbXIzT2VTUHRJOGlKTUVyMXZIbUxoUVJ6WlpNNGNVQXd1QjAtU3hGdXlkZkZSSUtSTzZZby1rYXU4bVJPSFZFOHFHd3N2TGhoamlRbHJYT2ZWdEo3TlU0RFJQdTRHb18xZ05acnFn?oc=5"
+        },
+        {
+          "ad": "Kabataş'ta Alarm! Yalancı Tavuk Vebası Nedeniyle Alım-Satım Yasaklandı! - Yeşilgiresun Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEo3bjdlSzQxX25BY3puWHF0SUZDNkFxSF92MnNzOUduRGtCdkhOejU5UTRLTjF3S25OMXBPeTlCeGNUZWFpZ2lHREk1RFZQcmpUSmY2T2doelJWUlA5aDhPeGJlbFdPbHhfR3E2VW42T29LOV9QVnlvLWRpQkRQQkswVk1adWdxeEdfQ1lJNUV3SXRNa2YxejdWa0JVbnc0TVllN2FmV3VHbmM0aVh3YlE0WjhMUdIBuwFBVV95cUxPbTI2WXM2WHlCRk9ZVklQeFpoQ2NEZmhyQVZqR1gxQnZMWGRuSm5yXzdvaHNGdWtEUmNHRWdDXzlNbWNPX2cwMVQzdk16RGZFX0prNlN3R2tVZ1p2WWgwQldpX3lzeHlCLW1TSUpOSkpZTHA4WnNxZ3M0N19zMzlUSmtWQTZNVnkxamxJTG5WZVJ5dTJFcFpsaUN3ai1CcXdMNE9WOV9sR1BmYVVVTlBsTVFYdDg1Qy1HYUgw?oc=5"
+        }
+      ]
+    },
+    {
+      "baslik": "Tavuklar Kendi Yumurtasını Neden Kırıp Yer? Kışın Başlayan Bu Kötü Huyu Bitirme Yolları",
+      "neden_simdi": "Kapalı kümes ortamında kış aylarında hareketsizlik, kalsiyum açığı ve can sıkıntısı tavuklarda yumurta yeme alışkanlığını tetikler.",
+      "nis_uyumu": 9,
+      "talep_isareti": "Arama önerisi: 'tavuklar neden yumurta yer' (puan: 11); genel arama: 'tavuklar neden yumurtlamaz' (20)",
+      "hassas": false,
+      "ozet": [
+        "Yumurta kabuğunun ince olması tavuğun kazara kırmasına ve tadını alıp alışkanlık kazanmasına yol açar.",
+        "Kışın kümes içine hapsolan tavuklarda can sıkıntısı ve protein/mineral eksikliği yumurta yemeyi artırır.",
+        "Follukların loş tutulması, sahte yumurta konması ve yumurtaların soğumadan sık toplanması bu davranışı kırabilir."
+      ],
+      "onerilen_aci": "Köy usulü pratik gözlemlerle; folluk düzeni, kabuk sertliği için mermer tozu/istiridye kabuğu desteği ve yumurtayı kümeste bekletmeme disiplini anlatılmalı.",
+      "kontrol_et": [
+        "Folluk tabanına eğim verilerek yumurtanın yuvarlandığı sistemlerin pratik köy kümesine uygulanabilirliği."
+      ],
+      "arama_ifadeleri": [
+        "tavuklar neden yumurta yer",
+        "tavuk yumurtasını yiyor ne yapmalıyım",
+        "folluk yapımı",
+        "yumurta yiyen tavuk nasıl engellenir"
+      ],
+      "kaynaklar": []
+    },
+    {
+      "baslik": "Kış Soğuğunda Tavuğa Ne Yedirilir? Soğukta Vücut Isısını Koruyan Yemleme Düzeni",
+      "neden_simdi": "Aralık ortasında düşen sıcaklıklarla birlikte tavuklar harcadıkları kaloriyi karşılayamazsa yumurtayı keser ve zayıf düşer.",
+      "nis_uyumu": 10,
+      "talep_isareti": "Ayın konusu: 'Soğukta yem ve su tüketimi'; Arama önerileri: 'tavuk yemi' (20), 'tavuk yemi nasıl yapılır' (14)",
+      "hassas": false,
+      "ozet": [
+        "Soğuk havada tavuklar aldıkları enerjinin büyük bölümünü ısınmak için harcar.",
+        "Akşam tüneğe çıkmadan önce verilen dane mısır ve tahılların sindirimi gece boyu vücut ısısını destekler.",
+        "Kışın protein dengesi kadar enerji veren karbonhidrat dengesinin de gözetilmesi gerekir."
+      ],
+      "onerilen_aci": "Fabrika yemi ile köydeki dane yemlerin (mısır, buğday) kış mevsiminde günün hangi saatinde ve ne oranda verileceği samimi bir dille açıklanmalı.",
+      "kontrol_et": [
+        "Aşırı dane mısır tüketiminin yağlanma ve yumurta verimi üzerindeki etkisi."
+      ],
+      "arama_ifadeleri": [
+        "kışın tavuklara ne yem verilir",
+        "tavuk yemi nasıl yapılır",
+        "soğukta tavuk besleme",
+        "tavuk yemi"
+      ],
+      "kaynaklar": []
+    },
+    {
+      "baslik": "Kış Ortasında Kuluçka Makinesi Çalışır mı? Soğuk Odada Çıkım Alırken Yapılan Hatalar",
+      "neden_simdi": "Aralık ayında kuluçka aramaları yüksek olmasına karşın, kış şartlarında kuluçka makinesinin bulunduğu ortam sıcaklığı çıkım oranını doğrudan etkiler.",
+      "nis_uyumu": 9,
+      "talep_isareti": "Arama önerileri: 'kuluçka makinesi' (20), 'kuluçka' (15), 'kuluçka makinesi yapımı' (11)",
+      "hassas": false,
+      "ozet": [
+        "Kuluçka makinelerinin sağlıklı çalışması için cihazın bulunduğu oda sıcaklığının belirli bir dengede kalması gerekir.",
+        "Kışın soğuk kiler veya depolarda çalıştırılan makinelerde rezistans yetersiz kalabilir ve nem dengesi bozulur.",
+        "Kışın çıkan civcivin büyüme ortamındaki ısıtıcı ihtiyacı bahar aylarına göre çok daha kritiktir."
+      ],
+      "onerilen_aci": "Kışın acele edip kuluçka basmak isteyen yetiştiricilere 'makineyi nereye koymalı, soğuk odada yalıtım ceketi gerekir mi, çıkan civciv kışın nasıl yaşatılır' sorularının yanıtı verilmeli.",
+      "kontrol_et": [
+        "Kuluçka makineleri için tavsiye edilen ideal oda sıcaklığı aralığı (genellikle 18-22°C civarı)."
+      ],
+      "arama_ifadeleri": [
+        "kışın kuluçka makinesi çalıştırılır mı",
+        "kuluçka makinesi oda sıcaklığı",
+        "kuluçka makinesi yapımı",
+        "kışın civciv bakımı"
+      ],
+      "kaynaklar": []
+    },
+    {
+      "baslik": "Kümeste Suluklar Buz Tutmasın: Kışın Donmayı Önleyen Köy Usulü Çözümler",
+      "neden_simdi": "Karaman ve iç bölgelerdeki hava durumu aramalarıyla birlikte kış soğukları netleşti; susuz kalan tavuk anında yumurtadan kesilir.",
+      "nis_uyumu": 10,
+      "talep_isareti": "Ayın konusu: 'Suluk donmasına karşı önlemler'; Trend: 'karaman hava durumu' (500+); Arama: 'tavuklar neden yumurtadan kesilir' (12)",
+      "hassas": false,
+      "ozet": [
+        "Tavuklar buzlu veya aşırı soğuk suyu içmekten kaçınır, susuzluk ise birkaç saat içinde yumurta verimini durdurabilir.",
+        "Metal ve plastik sulukların donma hızları birbirinden farklıdır.",
+        "Suluk içine tuzlu su şişesi koyma, suluk altı ısıtıcı tablalar veya kuytu köşe düzenlemeleri suyun donmasını geciktirir."
+      ],
+      "onerilen_aci": "Elektrikli suluk ısıtıcılarına bütçesi yetmeyen köylü için emniyetli, yangın riski taşımayan ve pratik su donma önleme taktikleri paylaşılmalı.",
+      "kontrol_et": [
+        "Suluk içine konulan kapalı tuzlu su şişesi yönteminin suyun sıcaklığını ne kadar süre donma noktasının üzerinde tuttuğu."
+      ],
+      "arama_ifadeleri": [
+        "tavuk suluğu donmaması için ne yapılır",
+        "kümes suluk donması",
+        "kışın tavuklara su nasıl verilir",
+        "tavuklar neden yumurtadan kesilir"
+      ],
+      "kaynaklar": []
+    }
+  ],
+  "aramaKaynaklari": []
+}
