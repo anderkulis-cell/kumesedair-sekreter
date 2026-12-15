@@ -1,0 +1,671 @@
+{
+  "tarih": "2026-12-15",
+  "genelTrendler": [
+    {
+      "baslik": "karaman hava durumu",
+      "trafik": "500+"
+    },
+    {
+      "baslik": "seda sayan",
+      "trafik": "2000+"
+    },
+    {
+      "baslik": "afet",
+      "trafik": "1000+"
+    },
+    {
+      "baslik": "eren kaşıkçı",
+      "trafik": "500+"
+    },
+    {
+      "baslik": "strasbourg - galatasaray",
+      "trafik": "200+"
+    },
+    {
+      "baslik": "ceza ve tevkifevleri genel müdürlüğü",
+      "trafik": "200+"
+    },
+    {
+      "baslik": "dune 1",
+      "trafik": "100+"
+    },
+    {
+      "baslik": "tuzlu kahve gökhan kim",
+      "trafik": "200+"
+    },
+    {
+      "baslik": "kanald canlı",
+      "trafik": "1000+"
+    },
+    {
+      "baslik": "afyonkarahisar",
+      "trafik": "200+"
+    }
+  ],
+  "aramaOnerileri": [
+    {
+      "oneri": "tavuklar neden yumurtlamaz",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 20
+    },
+    {
+      "oneri": "civciv",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 20
+    },
+    {
+      "oneri": "kuluçka makinesi",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 20
+    },
+    {
+      "oneri": "tavuk yemi",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 20
+    },
+    {
+      "oneri": "köy tavuğu",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 20
+    },
+    {
+      "oneri": "yumurta tavuğu",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 19
+    },
+    {
+      "oneri": "tavuk hastalığı",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 19
+    },
+    {
+      "oneri": "horozumu kaçırdılar",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 18
+    },
+    {
+      "oneri": "tavuk hastalığına ne iyi gelir",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 18
+    },
+    {
+      "oneri": "tavuk suyu çorbası",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 17
+    },
+    {
+      "oneri": "horoz",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 17
+    },
+    {
+      "oneri": "tavuk çorbası",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 16
+    },
+    {
+      "oneri": "tavuklar neden ölür",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 16
+    },
+    {
+      "oneri": "yumurta tavuğu cinsleri",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 16
+    },
+    {
+      "oneri": "kümes",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 16
+    },
+    {
+      "oneri": "horoz sesi",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 15
+    },
+    {
+      "oneri": "kuluçka",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 14
+    },
+    {
+      "oneri": "tavuk yemi nasıl yapılır",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 14
+    },
+    {
+      "oneri": "tavuk yemi yapma makinesi",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 14
+    },
+    {
+      "oneri": "tavuklar neden yumurtadan kesilir",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 13
+    },
+    {
+      "oneri": "yumurta tavuğu yetiştiriciliği",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 13
+    },
+    {
+      "oneri": "köy tavuğu haşlama",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 13
+    },
+    {
+      "oneri": "yumurta tavuğu fiyatları",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 12
+    },
+    {
+      "oneri": "tavuklar neden yumurta yer",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 11
+    },
+    {
+      "oneri": "civciv sesi",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 11
+    },
+    {
+      "oneri": "tavuk şarkısı",
+      "kaynaklar": [
+        "youtube"
+      ],
+      "puan": 10
+    },
+    {
+      "oneri": "tavuklar neden ishal olur",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 10
+    },
+    {
+      "oneri": "kuluçka makinesi yapımı",
+      "kaynaklar": [
+        "youtube",
+        "google"
+      ],
+      "puan": 10
+    },
+    {
+      "oneri": "kümes yapımı",
+      "kaynaklar": [
+        "youtube"
+      ],
+      "puan": 10
+    },
+    {
+      "oneri": "kümes sözlük anlamı",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 10
+    },
+    {
+      "oneri": "horoz lojistik",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 10
+    },
+    {
+      "oneri": "tavuk sote nasıl yapılır",
+      "kaynaklar": [
+        "youtube"
+      ],
+      "puan": 9
+    },
+    {
+      "oneri": "tavuk sote tarifi",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 9
+    },
+    {
+      "oneri": "tavuklar neden taş yer",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 9
+    },
+    {
+      "oneri": "civciv ailesi",
+      "kaynaklar": [
+        "youtube"
+      ],
+      "puan": 9
+    },
+    {
+      "oneri": "civciv çizimi",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 9
+    },
+    {
+      "oneri": "kuluçka makinesi fiyatları",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 9
+    },
+    {
+      "oneri": "kümesteki dostlarımız 3.sınıf",
+      "kaynaklar": [
+        "youtube"
+      ],
+      "puan": 9
+    },
+    {
+      "oneri": "kümes teli",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 9
+    },
+    {
+      "oneri": "tavuk yemi fiyatları",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 9
+    },
+    {
+      "oneri": "tavuk hastalığı nedir",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 9
+    },
+    {
+      "oneri": "köy tavuğu nasıl temizlenir",
+      "kaynaklar": [
+        "youtube"
+      ],
+      "puan": 9
+    },
+    {
+      "oneri": "köy tavuğu fiyatları",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 9
+    },
+    {
+      "oneri": "civciv resmi",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 8
+    },
+    {
+      "oneri": "kuluçka makinası yapımı",
+      "kaynaklar": [
+        "youtube"
+      ],
+      "puan": 8
+    },
+    {
+      "oneri": "kuluçka ne demek",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 8
+    },
+    {
+      "oneri": "tavuk yemi 50 kg",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 8
+    },
+    {
+      "oneri": "tavuk hastalığı nasıl geçer",
+      "kaynaklar": [
+        "youtube"
+      ],
+      "puan": 8
+    },
+    {
+      "oneri": "köy tavuğu nasıl pişirilir",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 8
+    },
+    {
+      "oneri": "tavuk dünyası",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 7
+    },
+    {
+      "oneri": "tavuklar neden tüy döker",
+      "kaynaklar": [
+        "youtube"
+      ],
+      "puan": 7
+    },
+    {
+      "oneri": "tavuklar neden tüy yer",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 7
+    },
+    {
+      "oneri": "civcivler",
+      "kaynaklar": [
+        "youtube"
+      ],
+      "puan": 7
+    },
+    {
+      "oneri": "civciv ingilizce",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 7
+    },
+    {
+      "oneri": "yumurta tavuğun reglisi",
+      "kaynaklar": [
+        "youtube"
+      ],
+      "puan": 7
+    },
+    {
+      "oneri": "yumurta tavuğun neresinden çıkar",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 7
+    },
+    {
+      "oneri": "kümesteki dostlarımız",
+      "kaynaklar": [
+        "youtube"
+      ],
+      "puan": 7
+    },
+    {
+      "oneri": "kümes ne demek",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 7
+    },
+    {
+      "oneri": "tavuk yemi yapımı",
+      "kaynaklar": [
+        "youtube"
+      ],
+      "puan": 7
+    },
+    {
+      "oneri": "tavuk yemi 50 kg fiyatı",
+      "kaynaklar": [
+        "google"
+      ],
+      "puan": 7
+    }
+  ],
+  "haberler": [
+    {
+      "sorgu": "tavuk kümes",
+      "baslik": "TÜİK Ekim 2026 Kümes Hayvancılığı: Yumurta arttı, tavuk eti azaldı - Anadolu Ekspres Gazetesi",
+      "kaynak": "Anadolu Ekspres Gazetesi",
+      "tarih": "Tue, 15 Dec 2026 04:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OalBYX2liQ1RMdXRPSmd1Wmx1aWtxSFlBX3BOdE4wVVNUOVpGOHotbW5MZzl6T1BmbjB3YVExb3NlMGpGdFJFZ2RLUEh0WFZGM3hjZ3lvLUdCbUpqUmF1SDROa21SNk1HN1BaUmxTMHh4Z2NVWl9ZR2ltNVpPak0?oc=5"
+    },
+    {
+      "sorgu": "tavuk kümes",
+      "baslik": "Kümes hayvancılığında çift haneli artış! TÜİK açıkladı: Yumurta üretimi 2 milyar adedi aştı - Sabah",
+      "kaynak": "Sabah",
+      "tarih": "Mon, 14 Dec 2026 07:30:24 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3dCVVR0Y3ZrZ21sQ2VWWHRNQjhxNkZXQXJib28xT05paWRkZjdfcHpqUmszRWJXYlpscnlINzhuZ29GeENJVWF5RGpqWGhVQzEyQS1OcWxnSmJfUE5DbGNRT2ttVVh5OHZrc1FjUmZqQks0QWNFeU9yOEFOR2tpbHJldXdsaHRpcGF2Z1FuVG9jbnBaVnpPSjdaVk1RNnJsVElDcXE2Y3JRQk52WWRnTG4wdTYzcVBOcXhCQ1I4QkJkeTdrakJjWWZR0gHMAUFVX3lxTE1EVTE5M3pNV29QWWZEOTJ6SWRuaHJMVDVud0I0bUNOcVZWcGh3RmVkRlg2T3lNcTNReWx3T2tDaUEtZkgwR1gxb2Y3LUhRaTc4c0hYOWpzOG5tTEdpbjRaRnFZdjdMdV83QTRPd1pXZzJxWVRsODI5RFo3VzZoem96dVp0eS1ZdUZZMUx0bjBydzBmVXNMWEVFU1Z0RHJZbVhCRjM4TTMzeGUwVllwcTBtWExPdVNmMmdGRXJnVzlRZ1BtWE5qbWYxTlJfcg?oc=5"
+    },
+    {
+      "sorgu": "tavuk kümes",
+      "baslik": "TÜİK Ekim ayı verilerini açıkladı: Tavuk eti üretimi düştü - kayserihaber.com",
+      "kaynak": "kayserihaber.com",
+      "tarih": "Mon, 14 Dec 2026 08:17:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcXNSd0hUd0g2TmtJYXlKT1ZwMHZvdHozelc2TUFYRU40aDBpTFk1cC1BenZWc3lwOUlwRE1kRm5jV204S0plbk5TS2ptaWFDWTVBektPNGZGOHNKekRSMGpGdjNwa002UTV0RmhBRWZZSHpNeFJiSjV2bw?oc=5"
+    },
+    {
+      "sorgu": "tavuk kümes",
+      "baslik": "Tavuk eti üretimi azaldı, yumurta üretimi yüzde 13,4 arttı - Howl.Link",
+      "kaynak": "Howl.Link",
+      "tarih": "Mon, 14 Dec 2026 07:54:15 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE11SEVqdFlGSVRjYVN5clkxLUtqU09IbTFzZ0lVSWxRZlNLb3lJR2psZXNlWGpZYVhMLXFJ?oc=5"
+    },
+    {
+      "sorgu": "tavuk kümes",
+      "baslik": "Hai Phong'daki birçok büyük süpermarket zincirinde Ogari marka kümes hayvanı eti bulunmaktadır. - Vietnam.vn",
+      "kaynak": "Vietnam.vn",
+      "tarih": "Tue, 15 Dec 2026 06:55:34 GMT",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ21DOHI4dEdTcGU2bVNFUWJTUzVrWHpOam5TWUxVZEhwRmxIU1RYUnJrMnNwRG9Ja0hqSnZnemMtQXN0bVV6WTJQZzhTY2NBdWtJTVB1T2tDX3hKUmdrdnpYOHNnZnR3Q25SUlVycmVQVUtLVjZzdFN3SWNCNEp4WjVEeTZSNjdRTlNkY2EzS1BST0lsM2loWTVEVQ?oc=5"
+    },
+    {
+      "sorgu": "yumurta fiyatları",
+      "baslik": "Şanlıurfa’da şaşırtan tablo: Ucuzlaması bile satışları kurtarmadı - Gazete İpekyol",
+      "kaynak": "Gazete İpekyol",
+      "tarih": "Tue, 15 Dec 2026 13:33:18 GMT",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWFV0U1NJOTZINUFVa096Z09VXzRIc0x4SWw4d1dmc1JJYW9Cb0UtczV1bDhJaUF1ZHF5Y3VveVZnWWwwUDJBLVFmZmYxVW9ReGhEYjBXZUtvVWdpMnZEVUhwb3R1NHgwRm5XS3lzS2VSYnYyeHRiSjNFckpBZnBLdWlzakNmalhNN1RpZ05mSktucm52dkpNeA?oc=5"
+    },
+    {
+      "sorgu": "yumurta fiyatları",
+      "baslik": "Markette süt, yumurta ve tavuk fiyatları neden değişiyor? TÜİK bugün yeni üretim verilerini açıklayacak - Haberton",
+      "kaynak": "Haberton",
+      "tarih": "Mon, 14 Dec 2026 06:02:27 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZjllU3N4akdpRjdTS01ENFZRVTVkRjVBbjZSbEJ3SXFKQ3FMYVd5WFdwaUlSTXY3Nzhxb2taX05kdXQ2Z2ZWRlkxZm1vN1NlYUZsdEFtbXdNNTRqeVg2N1Q5VVdiNlVHcnp0b2dDT1dRNXRSVWJIVkJtWW9QVlBNX3RWdHNuNEtLNFR4bmRaaldyVzNIbWoyOF9aaG5RanlrTFVNUnNOSjlDbDRZY0xOdDJNck9rN1dCdHVxZnV0Nzk?oc=5"
+    },
+    {
+      "sorgu": "yumurta fiyatları",
+      "baslik": "İran’da savaşın etkisiyle enflasyon yüzde 91’e çıktı | gdh dijital - Howl.Link",
+      "kaynak": "Howl.Link",
+      "tarih": "Tue, 15 Dec 2026 06:21:55 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFByOXdLT3hNYkZSSDJlUWJpSHBMYXJVUzgtRXB1bjNyRGtkaFhKTFJWNlZxLU1sTUZLTTNJ?oc=5"
+    },
+    {
+      "sorgu": "yumurta fiyatları",
+      "baslik": "TÜİK ekim ayı verilerini açıkladı: Tavuk eti üretimi azaldı, yumurta ve süt üretimi arttı - Cumhuriyet",
+      "kaynak": "Cumhuriyet",
+      "tarih": "Mon, 14 Dec 2026 07:25:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcXNhMHdjYk9SVVQwcUNGdlFQa0RURWxWSGl4M05nVzYtSlNZQ2pzbk5rYXpsN2tyeWR5a0wzOG9XSGx4RHpjMHFEN1YwQnpCTGZyYVppeWpfUl91N3N5Yk0xZGxRQWsxVTRWeFFIU21ITFNkZDVOcFNQaUVPSWs3Q0pnc0dvajFER1R3SkZmUWJERVViSlZadHJCQTRUMEc5MEFjOFczRVQ5c2QwZHJ0SWRPbU5TZDlQZGhFVzZvOURrY2JubkZwNVgwTDFfUQ?oc=5"
+    },
+    {
+      "sorgu": "yumurta fiyatları",
+      "baslik": "BİM'de 14 Aralık fırsatı! Bugün son gün: BİM'de hangi ürünler indirimde? - Nirvana Haber",
+      "kaynak": "Nirvana Haber",
+      "tarih": "Mon, 14 Dec 2026 08:17:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmFNS3lXUE84THJBc2Vxc1NBXy1ONFRLTmFIa0pQd1hiXzNKVEIxNXBXYmRteGZCbGY1LW1tckVmWkswWXVGbEs5eGpmQXByTE9LNlJ5OTNFYTcweE9KblBHbWRrelZRQWhtUVFkb2VLb2N2NGxIdEhPQmNNMDY2czVVakliQ09BUTJISV9SLVF6ZjVtT0JFV08wYUNqMVMyNmc?oc=5"
+    },
+    {
+      "sorgu": "kanatlı hayvan hastalığı",
+      "baslik": "Kabataş’ta Tavuk ve Yumurta Satışına Hastalık Nedeniyle Yasak Getirildi - Ordu Yeni Dönem Gazetesi",
+      "kaynak": "Ordu Yeni Dönem Gazetesi",
+      "tarih": "Mon, 14 Dec 2026 11:56:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON1k4ZzYwOVpEWUNtMGdob1FHVldiSVdmbmpxWWZjZVNrZ2dveFlzUllrNWFuV1FDUnZmQTc4U2NLbXIzT2VTUHRJOGlKTUVyMXZIbUxoUVJ6WlpNNGNVQXd1QjAtU3hGdXlkZkZSSUtSTzZZby1rYXU4bVJPSFZFOHFHd3N2TGhoamlRbHJYT2ZWdEo3TlU0RFJQdTRHb18xZ05acnFn?oc=5"
+    },
+    {
+      "sorgu": "kanatlı hayvan hastalığı",
+      "baslik": "Komşuda tavuk vebası alarmı! - Giresun Öncü Gazetesi",
+      "kaynak": "Giresun Öncü Gazetesi",
+      "tarih": "Tue, 15 Dec 2026 10:15:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10U3YzaE9NaUZpVzdDWG95a3FZZjdwLVVEZm45elU5X2RfWlZYZzJkaUw5QmlyMzg4Z1FHUmo1VlczeTg5clEtSHE4aG1zOENlUGtiVTU2aFRwV3RzcGozMm9SZWZ0WWxXc0lJcEhMaFJmQzFH0gF6QVVfeXFMTjVmZXFQTkw0WUswdGZoWTZZVEhxdDJFZEhtcDNtVWZNeWVjTVJUZW9zRGJMekdub3pLZ01RSXJicS02VlNLVXJIdXhQWmpBTjlCQnZ6YnNrOFBCZzJLdmM1Tk9GZHdidFg0LVhIUC1wSXN4ckY0Ni1YYkE?oc=5"
+    },
+    {
+      "sorgu": "kanatlı hayvan hastalığı",
+      "baslik": "Kabataş'ta Alarm! Yalancı Tavuk Vebası Nedeniyle Alım-Satım Yasaklandı! - Yeşilgiresun Gazetesi",
+      "kaynak": "Yeşilgiresun Gazetesi",
+      "tarih": "Tue, 15 Dec 2026 08:55:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEo3bjdlSzQxX25BY3puWHF0SUZDNkFxSF92MnNzOUduRGtCdkhOejU5UTRLTjF3S25OMXBPeTlCeGNUZWFpZ2lHREk1RFZQcmpUSmY2T2doelJWUlA5aDhPeGJlbFdPbHhfR3E2VW42T29LOV9QVnlvLWRpQkRQQkswVk1adWdxeEdfQ1lJNUV3SXRNa2YxejdWa0JVbnc0TVllN2FmV3VHbmM0aVh3YlE0WjhMUdIBuwFBVV95cUxPbTI2WXM2WHlCRk9ZVklQeFpoQ2NEZmhyQVZqR1gxQnZMWGRuSm5yXzdvaHNGdWtEUmNHRWdDXzlNbWNPX2cwMVQzdk16RGZFX0prNlN3R2tVZ1p2WWgwQldpX3lzeHlCLW1TSUpOSkpZTHA4WnNxZ3M0N19zMzlUSmtWQTZNVnkxamxJTG5WZVJ5dTJFcFpsaUN3ai1CcXdMNE9WOV9sR1BmYVVVTlBsTVFYdDg1Qy1HYUgw?oc=5"
+    },
+    {
+      "sorgu": "kanatlı hayvan hastalığı",
+      "baslik": "Kaynarca’daki tavuk ölümlerinde beklenen sonuç açıklandı! - Sakarya Yenihaber",
+      "kaynak": "Sakarya Yenihaber",
+      "tarih": "Tue, 15 Dec 2026 10:58:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOGlaN2FBeWppb1BCbUdpUDRIY29Xc0xCZnJVMWVlc19pS0dIZjJ2aTNVZUhaYlZaMUZMbk1jY05yX20zSGRDZXVkdVRJcUF4WEl6WTBFOXFCcTVld1FnUHBPMWdnWXY5VDloYmNfY01NN09leE0tZG1ubGlleHdhODVMRHNCUHJDd2R6OGRMYm93Y2cxcWk3bnpHVHFkQUlsalpHd0NR0gGrAUFVX3lxTE5GT0lPSzRTdEprWDF4aTA1SHhrdkFYWURoenF1VGNLYnkyMUdiNmN4ZDFidHdEaHRuamJTUUtLdzQ0blJwejdtX09lYnhRdGJoQ0dReUY1d2VCV3Y2bDlRSGExcml2bjd3aHl1cXJxMFNQQUtBbDlPYXU0cEFKUi1ibFM3NEk5MTV1VVB6UUZ6LVpfcVNybW9IZHd6bUlkb0tjTjlFZmRlckhSSQ?oc=5"
+    },
+    {
+      "sorgu": "kanatlı hayvan hastalığı",
+      "baslik": "Kaynarca’daki Tavuk Ölümleri Paniğe Neden Olmuştu: Valilikten Korkutan İddialara Son Nokta! - Bizim Sakarya Gazetesi",
+      "kaynak": "Bizim Sakarya Gazetesi",
+      "tarih": "Tue, 15 Dec 2026 08:30:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQTlXRWJTZDliUnJPenpHZ2dHaldFTlg5T2FMenhIeGVYbUlsaWw2ZXpOXzFtUWVncGF6dTNuSXp5d0VUQ3ZrLTRHSGItZ3BVdWFkX3hpTEx5VzhNS1hYS0pRVU0zWHF3VzJmVnF3WkJib0dxSHhwdDJnMGdJNmtHeU5KMFAzYXdRT3VhWlJMOE05aEp0c2l1a0dZaDdzZFRxU1NJLUtiQzcwczV3d0txa3cydi1NemlVQVRHdA?oc=5"
+    },
+    {
+      "sorgu": "kuş gribi",
+      "baslik": "Hong Kong, kuş gribi nedeniyle Almanya, Polonya ve ABD'nin bazı bölgelerinden kanatlı ithalatını durdurdu - Anadolu Ajansı",
+      "kaynak": "Anadolu Ajansı",
+      "tarih": "Mon, 14 Dec 2026 15:53:59 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMjVhUzJyQmw1dHpfMWVLWG5pMDZrT21TNWM5dTRrRUZrMHFnN1JpUGUzVFBBdm9TbGdwTHN2X3lySVA2b2lMc3RBN2JCUWN4U0VMVzZhU1dubF9KR0pNMnBHcEVaQmtLWkVaVTEtMXY5eHdLNGsxLXNrbWhiVnJVMjluRmFfTF9MVUE0b3NjWmI1eXVpS2pSN2NGaVlCTnVmM1VSWF9MdGtwdkY2ektTem4zQmZBRUZ4QUVMMnhkcEFNSG8zcUlWLU1wNWNlXzJKdkN1NFljalE?oc=5"
+    },
+    {
+      "sorgu": "kuş gribi",
+      "baslik": "Hong Kong kuş gribi nedeniyle 3 ülkeden kanatlı eti ithalatını durdurdu - gdh dijital",
+      "kaynak": "gdh dijital",
+      "tarih": "Mon, 14 Dec 2026 16:51:16 GMT",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTjdGSjFfSTNQaUVxQkRQZVR6Rkp3UHFEeVpWNUMtZlZqUy1lTXQtd25HMXVsbWR5a25QYmtaOVVIdkQtTnpJbERwbkZPc2x2Ym9NSUxHMENkb3BFR0RQcEswUUNNQTRXN1JUNWRpLVdVT2lVYm5Ha1RsX05RUmJhNXNFRE5vdkpxdG9NNUFmSm41ZkRmajQtMVptdEZQQUtpUEd5cVJXN2NyWGpxeDBLY2lB?oc=5"
+    },
+    {
+      "sorgu": "kuş gribi",
+      "baslik": "Hong Kong'dan Kuş Gribi Önlemi: Almanya, Polonya ve ABD'nin Bazı Bölgelerinden İthalat Durduruldu - N Gazete",
+      "kaynak": "N Gazete",
+      "tarih": "Mon, 14 Dec 2026 21:00:29 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWjF3TWJmanQ5Zl9FMzE0aGdsU0pIeFY5TXViV3RsX1J5RzE5NGI2WVZEb3RTZDVuUGJlTHp5SmRPYXpvTnB2R0JzeFptQTlsRmlqMHpsWVpmM2Q0MU9MTXBHQ25LNkdTcTlIUU10dkM2dG9UZjFCd3ZsejlPOVBRRUdIdkd1VWloYTVVS0NFY1dtSWh1UFF5Z1lwMzI5dExaWTVMeHNqMXZsRUNpWmNRdVFVYmw3UnBTRVHSAcoBQVVfeXFMTnJaMkxjemtFd09SQ2tzcVNRLUVBV2Q5MHBIYWJVYmFTckpWMzJiXzUxZk1SXzdldGdoVzh2M2dBSXpWaktpVU1ic0RWSU4yTUs1UmdrYUE4eWMtdi10Q1Z3cGxPMXY2V0xSVWhicGlPb0ZnZWNhZXhHdmQxeVFBa1p6eXg2SlhTVUVKRGZTRUNhSElnTFRvY3dKQXlFcGljZkxkWExFVTUyN0JLSGtPa2p4S0xvVTVJS0pIcVNnOGc2UGdvQklEVUZjZw?oc=5"
+    },
+    {
+      "sorgu": "kuş gribi",
+      "baslik": "Hong Kong, kuş gribi nedeniyle 3 ülkeden kanatlı ithalatını durdurdu - Bengü Türk",
+      "kaynak": "Bengü Türk",
+      "tarih": "Mon, 14 Dec 2026 15:54:07 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0pOLVJuSGhhdlN1TmNMdDA4N2JaSktvRXR2ZDZ3X0c4aTZYZ2VxVmVFem5KT3p6RnhobFdIZE5BTHBJeUczYllxYVo3TGNGcEZjS3A2Q1dOVmN0SnN3Z2tzeC1haERBak9PUkYwelQxQzBXaWFiejZuWnVnUmVZeFBLVGdGaFh4c2txd2hkeG5EajJPWFRPY0NRbVRvVVgxRHA5MVh4SzRnY0HSAbABQVVfeXFMTTJUa1VDc1QyY0RYa09lTGx6d1FQekNVM3NzNFBtMkdidVZKMkI0UG95RDRpTjFnZ29zMmpFbHk3QmlUU2M4Zm91LTF3d1BxVG9abWtZOHBJTDZzMXA2VHRnd2EyMjctMl9IcDNsU1FVZUw3SHM4VUwxSGk5Ykh3NHk5dTRmM09mVGVYYmpJd2haWkpLTGF6NUJqa3BaQi13eDFTRFFOS2hpUi1GY1BDaVo?oc=5"
+    },
+    {
+      "sorgu": "kuş gribi",
+      "baslik": "Sakarya'da tavuk ölümleri ile ilgili flaş açıklama - Akyazı Haber",
+      "kaynak": "Akyazı Haber",
+      "tarih": "Tue, 15 Dec 2026 09:49:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUDZBQVFhZHNaZW9maTA5M3JjNV85bEVyMHpwU0w4aGJvd3BaX0NjRkU0dWsycWhBYkw1SlhCQ0NkSnVIMGVDUUliUDFXT1FoR21RbDhQVkUzUnk4QmNITjZtSTkyeEs5YVZNUUNHYnJNQ29JNVViTVFPQUc2LWJIRVE2QmotcUlKNTlYVUVJQQ?oc=5"
+    },
+    {
+      "sorgu": "civciv",
+      "baslik": "Yenipazar’da yeni ’Sarı Civciv’ler görücüye çıktı - Medya Gazete",
+      "kaynak": "Medya Gazete",
+      "tarih": "Sun, 13 Dec 2026 09:27:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMFdyY1pHcHlkd3B2QkFlWG4tQktuanZnV091WGVzVE93eGRGeUdVOXhaODQtUkdIQVo1eHc4TkE0Mnkwb0dSTVpPS2Z5aFhVSl9NN3RBel9QNlM5RFdDOHhpcEtZTnpVdjc1cFh5Q2t3cVJiRXd0T0prVzJfbDBDekRJOTZNZzQ?oc=5"
+    },
+    {
+      "sorgu": "civciv",
+      "baslik": "Yenipazar’da yeni ’Sarı Civciv’ler görücüye çıktı - Kars Manşet",
+      "kaynak": "Kars Manşet",
+      "tarih": "Sun, 13 Dec 2026 09:27:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM0UtTUxLamNYdUMzWjdGWEpqamFoYmtzam42RUF2S3lkdzRPMTZZQUtoQWdRcVA2UzFHVGJLUkNTN3h1cGM1RjJrVmdDZ0FBbkN6SUhKeGVVSjJ3R3N3SUFBMjNoV0xGNFdRVWJ5Z2dSdjBMek9RTzJxUnZIa1ByU2dUM1N4UGFIWE5fQ096emJLbFdJUDQ5eDhvNThnZjRaZWJFTlBR0gGmAUFVX3lxTE8zRS1NTEtqY1h1QzNaN0ZYSmpqYWhia3NqbjZFQXZLeWR3NE8xNllBS2hBZ1FxUDZTMUdUYktSQ1M3eHVwYzVGMmtWZ0NnQUFuQ3pJSEp4ZVVKMndHc3dJQUEyM2hXTEY0V1FVYnlnZ1J2MEx6T1FPMnFSdkhrUHJTZ1QzU3hQYUhYTl9DT3p6YktsV0lQNDl4OG81OGdmNFplYkVOUFE?oc=5"
+    },
+    {
+      "sorgu": "civciv",
+      "baslik": "Yenipazar’da yeni ’Sarı Civciv’ler görücüye çıktı - Aydın Havadisleri",
+      "kaynak": "Aydın Havadisleri",
+      "tarih": "Sun, 13 Dec 2026 09:30:30 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmZST1h3Rjhvc3Zkb2Myd3kwaEVyc0VKQ0cxaFhpdXlCV1dTNHpvbk5fdUJIU242UXJ0ekVQYjVFVkN4MXJOUkxrZ29aZVppMUVJemFEMUE3TjFlcExMT2VzRUd2dlZLZ1JLeVRHNFBBTm8wcTZNbG9DSnc0NmRneUV3?oc=5"
+    },
+    {
+      "sorgu": "civciv",
+      "baslik": "Yenipazar Aydın'da \"Sarı Civciv\" İsimli Yeni Otobüsler Tanıtıldı - Mersin Haber",
+      "kaynak": "Mersin Haber",
+      "tarih": "Sun, 13 Dec 2026 09:27:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjVno2d0tXMWVzVks2WlloU3QwWjQyS2hGdzdLM1Z5YXNuR1NqSE95MnBLSEhrWW9RUjg0SjJhVU12RVAxak5oQ3RKVjVMRHJ6UnpwdmJpWdIBV0FVX3lxTFBjVno2d0tXMWVzVks2WlloU3QwWjQyS2hGdzdLM1Z5YXNuR1NqSE95MnBLSEhrWW9RUjg0SjJhVU12RVAxak5oQ3RKVjVMRHJ6UnpwdmJpWQ?oc=5"
+    },
+    {
+      "sorgu": "civciv",
+      "baslik": "Aydın'ın ulaşım ağında Sarı Civciv dönemi: Yenipazar'da büyük heyecan - Havadis",
+      "kaynak": "Havadis",
+      "tarih": "Sun, 13 Dec 2026 09:34:45 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUTJMNnVyQXdhOWpVaHNoemUycmRkbWRtN0xNREg1REltQUpzVTNTOWF5c2lQZWZxSEs5MFBfOTBrcjFCR1ZSd1ZSQ0tNNThIcGJZTmdnUWl0bWFNLXVHUGxVbmF6N1pZcWhTVUNGSGZ5R1hJbW5adXVYV0QwLXZfcURXMFc0NkNEZ2NJcUdORDNKTktNNE1Wd3lPcWpLUHdZR2lVTDVGcm4?oc=5"
+    }
+  ]
+}

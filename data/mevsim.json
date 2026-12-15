@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "months": {
+    "10": {
+      "season": "sonbahar",
+      "topics": [
+        "Tüy değişimi dönemi",
+        "Kışa hazırlık",
+        "Yırtıcı hayvan aktivitesi",
+        "Sürü yenileme planı"
+      ]
+    },
+    "11": {
+      "season": "sonbahar",
+      "topics": [
+        "Tüy değişimi dönemi",
+        "Kışa hazırlık",
+        "Yırtıcı hayvan aktivitesi",
+        "Sürü yenileme planı"
+      ]
+    },
+    "12": {
+      "season": "kış",
+      "topics": [
+        "Kümes yalıtımı ve havalandırma dengesi",
+        "Suluk donmasına karşı önlemler",
+        "Kışın aydınlatma programı",
+        "Soğukta yem ve su tüketimi"
+      ]
+    },
+    "01": {
+      "season": "kış",
+      "topics": [
+        "Kümes yalıtımı ve havalandırma dengesi",
+        "Suluk donmasına karşı önlemler",
+        "Kışın aydınlatma programı",
+        "Soğukta yem ve su tüketimi"
+      ]
+    },
+    "02": {
+      "season": "kış",
+      "topics": [
+        "Kümes yalıtımı ve havalandırma dengesi",
+        "Suluk donmasına karşı önlemler",
+        "Kışın aydınlatma programı",
+        "Soğukta yem ve su tüketimi"
+      ]
+    },
+    "03": {
+      "season": "ilkbahar",
+      "topics": [
+        "Civciv büyütme hazırlığı",
+        "Kuluçka dönemi",
+        "Parazit kontrolü",
+        "Mera ve gezinti alanı düzeni"
+      ]
+    },
+    "04": {
+      "season": "ilkbahar",
+      "topics": [
+        "Civciv büyütme hazırlığı",
+        "Kuluçka dönemi",
+        "Parazit kontrolü",
+        "Mera ve gezinti alanı düzeni"
+      ]
+    },
+    "05": {
+      "season": "ilkbahar",
+      "topics": [
+        "Civciv büyütme hazırlığı",
+        "Kuluçka dönemi",
+        "Parazit kontrolü",
+        "Mera ve gezinti alanı düzeni"
+      ]
+    },
+    "06": {
+      "season": "yaz",
+      "topics": [
+        "Sıcak stresi",
+        "Su ve gölgelendirme",
+        "Yumurta toplama ve saklama",
+        "Sinek ve haşere kontrolü"
+      ]
+    },
+    "07": {
+      "season": "yaz",
+      "topics": [
+        "Sıcak stresi",
+        "Su ve gölgelendirme",
+        "Yumurta toplama ve saklama",
+        "Sinek ve haşere kontrolü"
+      ]
+    },
+    "08": {
+      "season": "yaz",
+      "topics": [
+        "Sıcak stresi",
+        "Su ve gölgelendirme",
+        "Yumurta toplama ve saklama",
+        "Sinek ve haşere kontrolü"
+      ]
+    },
+    "09": {
+      "season": "sonbahar",
+      "topics": [
+        "Tüy değişimi dönemi",
+        "Kışa hazırlık",
+        "Yırtıcı hayvan aktivitesi",
+        "Sürü yenileme planı"
+      ]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "guncellendi": "2026-12-15",
+  "kayitlar": [
+    {
+      "id": "KS-0001",
+      "konu": "Sonbaharda tavukların yumurtayı kesmesi",
+      "baslik": "Tavukların Yumurtayı Kesti mi? Hasta Değil, Tüy Değiştiriyor Olabilir",
+      "durum": "üretimde"
+    },
+    {
+      "id": "KS-0002",
+      "konu": "Kışa girmeden kümeste tilki ve sansar açıkları",
+      "baslik": "Tilki Kümese Nereden Girer? Kıştan Önce Bu Açıkları Kapat",
+      "durum": "üretimde"
+    },
+    {
+      "id": "KS-0003",
+      "konu": "Kışın tavuklara ek ışık vermeli mi",
+      "baslik": "Kışın Yumurta İçin Kümese Lamba Takmalı mısın?",
+      "durum": "üretimde"
+    },
+    {
+      "id": "KS-0004",
+      "konu": "Kışın kümeste nem ve havalandırma",
+      "baslik": "Kışın Kümesi Sımsıkı Kapatma",
+      "durum": "video onayı bekliyor"
+    },
+    {
+      "id": "KS-0005",
+      "konu": "İnce kabuklu yumurta nedenleri",
+      "baslik": "Yumurta Kabuğu Neden İnce Olur?",
+      "durum": "video onayı bekliyor"
+    },
+    {
+      "id": "KS-0006",
+      "konu": "Tavukların toz banyosu",
+      "baslik": "Tavuklar Neden Toprakta Yıkanır?",
+      "durum": "video onayı bekliyor"
+    },
+    {
+      "id": "KS-0007",
+      "konu": "Kuluçka makinesinde yumurtadan civcive",
+      "baslik": "Yumurtadan Civcive 21 Gün",
+      "durum": "video onayı bekliyor"
+    },
+    {
+      "id": "KS-0008",
+      "konu": "Kümes tasarımı ölçüleri",
+      "baslik": "İyi Kümesin 7 Kuralı",
+      "durum": "video onayı bekliyor"
+    },
+    {
+      "id": "KS-0009",
+      "konu": "Hasta tavuğun erken belirtileri",
+      "baslik": "Tavuğun Hasta Olduğunu Gösteren 6 Erken İşaret",
+      "durum": "araştırılıyor"
+    }
+  ]
+}
