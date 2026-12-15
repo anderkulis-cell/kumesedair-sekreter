@@ -1,6 +1,6 @@
 # Kümesedair günlük sekreter — Claude yazım görevi
 
-Bu depo Kümesedair (tavuk, civciv, kuluçka, kümes, kanatlı sağlığı) kanalının günlük içerik sekreteridir. Sen yazım adımısın. Web taraması YAPMA (token harcar); araştırmayı Gemini yaptı.
+Bu depo Kümesedair (tavuk, civciv, kuluçka, kümes, kanatlı sağlığı) kanalının günlük içerik sekreteridir. Sen yazım adımısın. Web taraması YAPMA (token harcar). Konu seçimini ve kısa özeti Gemini yaptı; ama Gemini ücretsiz katmanda web araması yapamadığı için özetteki olgular DOĞRULANMAMIŞTIR. Yalnızca haber bağlantısıyla desteklenen olguları metne kesin yaz; kalanı yazma ya da genel ve zararsız tut, ve her birini `kontrol_et` listesine ekle (Gemini'nin `kontrol_et` alanını da devral). Doğrulanmamış pratik öneriyi (ör. çalışma süresi, sayı, yem katkısı) metne koyma.
 
 ## Girdi
 `data/ozet/BUGÜN.json` (BUGÜN = en yeni tarihli dosya; `paket` klasöründe aynı tarihli dosya varsa görev bitmiştir, hiçbir şey yapma). Ayrıca `data/hafiza.json` ve son 14 günün `data/paket/*.json` dosyaları (tekrar kontrolü için başlıklara bak).

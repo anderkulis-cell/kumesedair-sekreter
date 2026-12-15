@@ -11,6 +11,7 @@ const site = join(kok, 'site');
 await rm(site, { recursive: true, force: true });
 await mkdir(join(site, 'data'), { recursive: true });
 await cp(join(kok, 'web'), site, { recursive: true });
+await mkdir(join(kok, 'data', 'paket'), { recursive: true });
 await cp(join(kok, 'data', ornek ? 'ornek/paket' : 'paket'), join(site, 'data', 'paket'), { recursive: true });
 await cp(join(kok, 'data', ornek ? 'ornek/index.json' : 'index.json'), join(site, 'data', 'index.json'));
 console.log(`site/ hazır${ornek ? ' (ÖRNEK veri)' : ''}`);
