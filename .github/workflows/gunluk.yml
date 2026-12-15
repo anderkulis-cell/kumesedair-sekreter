@@ -1,0 +1,28 @@
+name: Günlük araştırma
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  arastir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Ücretsiz kaynaklardan ham veri topla
+        run: node scripts/topla.mjs
+      - name: Gemini ile ele ve özetle
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/ozet-gemini.mjs
+      - name: Özeti depoya yaz
+        run: |
+          git config user.name "sekreter-bot"
+          git config user.email "sekreter-bot@users.noreply.github.com"
+          git add data/ozet
+          git diff --cached --quiet || git commit -m "ozet $(date -u +%F)"
+          git push
