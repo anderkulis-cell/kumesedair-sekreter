@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 const kok = join(dirname(fileURLToPath(import.meta.url)), '..');
 const bugun = new Date().toISOString().slice(0, 10);
 const ay = bugun.slice(5, 7);
-const MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const KEY = process.env.GEMINI_API_KEY;
 if (!KEY) {
   console.error('GEMINI_API_KEY yok. Ayar: GitHub > Settings > Secrets > GEMINI_API_KEY');
@@ -44,22 +44,23 @@ Bugün: ${bugun}. Mevsim: ${mevsim.season ?? '?'}; bu ayın kanal konuları: ${(
 HAM VERİ (ücretsiz kaynaklardan bugün toplandı):
 Genel Türkiye trendleri: ${JSON.stringify(ham.genelTrendler)}
 Tavukla ilgili arama önerileri (puan yüksek = daha çok aranıyor olabilir): ${JSON.stringify(ham.aramaOnerileri.slice(0, 40))}
-Haber başlıkları: ${JSON.stringify(ham.haberler.map((h) => `${h.baslik} (${h.kaynak})`))}
+Haberler (başlık, kaynak, bağlantı): ${JSON.stringify(ham.haberler.map((h) => ({ b: h.baslik, k: h.kaynak, url: h.link })))}
 
 DAHA ÖNCE YAPILAN/ÖNERİLEN KONULAR (tekrarlama): ${JSON.stringify([...hafiza.kayitlar.map((k) => k.baslik), ...gecmis])}
 
 GÖREV:
 1. Kümesedair'e gerçekten uyan EN FAZLA 5 aday konu seç. Alakasız genel trendleri (ünlü, spor, siyaset) alma; ancak bir kümes/tavuk bağlantısı doğal ve dürüstse alabilirsin.
-2. Google Arama ile her adayı doğrula; ölçülebilir olguları, güncel haberi ve kaynakları bul.
-3. Sayı, doz, tedavi süresi, ilaç adı UYDURMA. Kaynakta yoksa yazma. Teşhis/tedavi önerme; sağlıkla ilgiliyse hassas=true yaz.
+2. Web araması yapamıyorsun. YALNIZCA yukarıdaki ham veriye ve kesin bildiğin genel bilgiye dayan. Emin olmadığın olguyu yazma; "ozet" maddelerini kısa tut, kaynağı haber bağlantısıysa "kaynaklar"a ekle, yoksa kaynak listesini boş bırak.
+3. Sayı, doz, tedavi süresi, ilaç adı UYDURMA. Teşhis/tedavi önerme; sağlıkla ilgiliyse hassas=true yaz. Doğrulanması gereken her şeyi "kontrol_et" alanına yaz.
 4. Daha önce yapılan konuların aynısını önerme; yeni bir açı bulabiliyorsan açıyı belirt.
 
 YALNIZCA şu şemada geçerli JSON döndür (başka metin, markdown çiti yok):
-{"adaylar":[{"baslik":"...","neden_simdi":"1-2 cümle","nis_uyumu":1-10,"talep_isareti":"hangi veri/kaynak","hassas":false,"ozet":["kaynaklı, kısa olgu 1","olgu 2","olgu 3"],"onerilen_aci":"...","arama_ifadeleri":["..."],"kaynaklar":[{"ad":"...","url":"..."}]}]}`;
+{"adaylar":[{"baslik":"...","neden_simdi":"1-2 cümle","nis_uyumu":1-10,"talep_isareti":"hangi veri/kaynak","hassas":false,"ozet":["kaynaklı, kısa olgu 1","olgu 2","olgu 3"],"onerilen_aci":"...","kontrol_et":["doğrulanması gereken nokta"],"arama_ifadeleri":["..."],"kaynaklar":[{"ad":"...","url":"..."}]}]}`;
 
 async function cagir(model) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
-  const govde = { contents: [{ parts: [{ text: istem }] }], tools: [{ google_search: {} }] };
+  const govde = { contents: [{ parts: [{ text: istem }] }] };
+  if (process.env.GEMINI_ARAMA === '1') govde.tools = [{ google_search: {} }]; // ücretsiz katmanda yok; ücretli hesapta açılabilir
   for (let deneme = 1; deneme <= 2; deneme++) {
     const r = await fetch(url, {
       method: 'POST',
@@ -76,12 +77,25 @@ async function cagir(model) {
   }
 }
 
-// Ücretsiz katmanda Google Arama yalnızca Gemini 2.5 modellerinde var; sırayla dene.
-const MODELLER = [...(process.env.GEMINI_MODEL ? [process.env.GEMINI_MODEL] : []), 'gemini-2.5-flash', 'gemini-2.5-flash-lite'];
+// Ücretsiz katmanda arama aracı yok; yalnızca metin üretimi kullanılır. Modeller sırayla denenir,
+// ardından hesabın gerçekten erişebildiği flash modelleri otomatik bulunur.
+async function bulunanModeller() {
+  try {
+    const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200', { headers: { 'x-goog-api-key': KEY } });
+    if (!r.ok) return [];
+    const { models = [] } = await r.json();
+    return models
+      .filter((m) => (m.supportedGenerationMethods ?? []).includes('generateContent'))
+      .map((m) => m.name.replace(/^models\//, ''))
+      .filter((n) => /^gemini-.*flash/.test(n) && !/image|tts|live|audio|robotics|computer|embedding|preview-\d/.test(n))
+      .sort((a, b) => (/lite/.test(b) ? 1 : 0) - (/lite/.test(a) ? 1 : 0));
+  } catch { return []; }
+}
+const MODELLER = [...new Set([...(process.env.GEMINI_MODEL ? [process.env.GEMINI_MODEL] : []), 'gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-3.6-flash', ...(await bulunanModeller())])].slice(0, 6);
 let yanit, kullanilan;
 const hatalar = [];
 for (const m of MODELLER) {
-  try { yanit = await cagir(m); kullanilan = m; break; } catch (e) { hatalar.push(e.message); console.error(e.message); }
+  try { yanit = await cagir(m); kullanilan = m; break; } catch (e) { hatalar.push(e.message); console.error(e.message); console.log(`::error::${e.message}`); }
 }
 if (!yanit) {
   console.error('Hiçbir model yanıt vermedi:\n' + hatalar.join('\n'));
