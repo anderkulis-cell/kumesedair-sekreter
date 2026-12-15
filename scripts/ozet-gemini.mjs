@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 const kok = join(dirname(fileURLToPath(import.meta.url)), '..');
 const bugun = new Date().toISOString().slice(0, 10);
 const ay = bugun.slice(5, 7);
-const MODEL = process.env.GEMINI_MODEL || 'gemini-3.8-flash';
+const MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
 const KEY = process.env.GEMINI_API_KEY;
 if (!KEY) {
   console.error('GEMINI_API_KEY yok. Ayar: GitHub > Settings > Secrets > GEMINI_API_KEY');
@@ -57,10 +57,10 @@ GÖREV:
 YALNIZCA şu şemada geçerli JSON döndür (başka metin, markdown çiti yok):
 {"adaylar":[{"baslik":"...","neden_simdi":"1-2 cümle","nis_uyumu":1-10,"talep_isareti":"hangi veri/kaynak","hassas":false,"ozet":["kaynaklı, kısa olgu 1","olgu 2","olgu 3"],"onerilen_aci":"...","arama_ifadeleri":["..."],"kaynaklar":[{"ad":"...","url":"..."}]}]}`;
 
-async function cagir() {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
+async function cagir(model) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
   const govde = { contents: [{ parts: [{ text: istem }] }], tools: [{ google_search: {} }] };
-  for (let deneme = 1; deneme <= 4; deneme++) {
+  for (let deneme = 1; deneme <= 2; deneme++) {
     const r = await fetch(url, {
       method: 'POST',
       headers: { 'x-goog-api-key': KEY, 'Content-Type': 'application/json' },
@@ -68,15 +68,25 @@ async function cagir() {
       signal: AbortSignal.timeout(120000),
     });
     if (r.ok) return r.json();
-    if ([429, 500, 503].includes(r.status) && deneme < 4) {
-      await new Promise((s) => setTimeout(s, 15000 * deneme));
+    if ([429, 500, 503].includes(r.status) && deneme < 2) {
+      await new Promise((s) => setTimeout(s, 20000));
       continue;
     }
-    throw new Error(`Gemini ${r.status}: ${(await r.text()).slice(0, 300)}`);
+    throw new Error(`${model} -> Gemini ${r.status}: ${(await r.text()).replace(/\s+/g, ' ').slice(0, 250)}`);
   }
 }
 
-const yanit = await cagir();
+// Ücretsiz katmanda Google Arama yalnızca Gemini 2.5 modellerinde var; sırayla dene.
+const MODELLER = [...(process.env.GEMINI_MODEL ? [process.env.GEMINI_MODEL] : []), 'gemini-2.5-flash', 'gemini-2.5-flash-lite'];
+let yanit, kullanilan;
+const hatalar = [];
+for (const m of MODELLER) {
+  try { yanit = await cagir(m); kullanilan = m; break; } catch (e) { hatalar.push(e.message); console.error(e.message); }
+}
+if (!yanit) {
+  console.error('Hiçbir model yanıt vermedi:\n' + hatalar.join('\n'));
+  process.exit(1);
+}
 const aday = yanit.candidates?.[0];
 const metin = (aday?.content?.parts ?? []).map((p) => p.text ?? '').join('').trim();
 const json = metin.replace(/^```(?:json)?\s*|\s*```$/g, '');
@@ -90,7 +100,7 @@ try {
   process.exit(1);
 }
 const aramaKaynaklari = (aday?.groundingMetadata?.groundingChunks ?? []).map((c) => c.web?.uri).filter(Boolean);
-const cikti = { tarih: bugun, model: MODEL, adaylar: sonuc.adaylar ?? [], aramaKaynaklari };
+const cikti = { tarih: bugun, model: kullanilan, adaylar: sonuc.adaylar ?? [], aramaKaynaklari };
 await mkdir(join(kok, 'data', 'ozet'), { recursive: true });
 await writeFile(join(kok, 'data', 'ozet', `${bugun}.json`), JSON.stringify(cikti, null, 2), 'utf8');
-console.log(`Özet yazıldı: ${cikti.adaylar.length} aday (${MODEL})`);
+console.log(`Özet yazıldı: ${cikti.adaylar.length} aday (${kullanilan})`);
