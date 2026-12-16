@@ -1,0 +1,83 @@
+{
+  "tarih": "2026-12-16",
+  "model": "gemini-3.5-flash-lite",
+  "adaylar": [
+    {
+      "baslik": "Kışın Yumurta Üretimi Arttı mı? TÜİK Ekim Verileri ve Kışın Düşen Verim Gerçeği",
+      "neden_simdi": "TÜİK'in yeni açıkladığı ekim ayı kümes hayvancılığı verilerinde yumurta üretimindeki artış dikkat çekerken, kış aylarında köylerde tavukların yumurtadan kesilmesi en sık aranan sorular arasında yer alıyor.",
+      "nis_uyumu": 9,
+      "talep_isareti": "TÜİK ekim ayı raporları ve 'tavuklar neden yumurtlamaz' arama önerisi (puan: 20)",
+      "hassas": false,
+      "ozet": [
+        "TÜİK ekim ayı verilerine göre yumurta üretimi çift haneli artış gösterdi.",
+        "Aynı dönemde tavuk eti üretiminde ise düşüş yaşandı.",
+        "Kış aylarında havaların soğuması ve günlerin kısalmasıyla ev tipi kümeslerde yumurta veriminde azalma görülebiliyor."
+      ],
+      "onerilen_aci": "Genel istatistikleri köydeki gerçeklikle harmanlayarak, 'Büyük tesisler üretimi artırırken bizim kümesler neden sessiz?' sorusuna samimi bir yanıt aramak.",
+      "kontrol_et": [
+        "TÜİK ekim 2026 kümes hayvancılığı verilerinin tam yüzdesel oranları."
+      ],
+      "arama_ifadeleri": [
+        "tavuklar neden yumurtlamaz",
+        "tüik ekim kümes hayvancılığı yumurta üretimi"
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Sabah",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3dCVVR0Y3ZrZ21sQ2VWWHRNQjhxNkZXQXJib28xT05paWRkZjdfcHpqUmszRWJXYlpscnlINzhuZ29GeENJVWF5RGpqWGhVQzEyQS1OcWxnSmJfUE5DbGNRT2ttVVh5OHZrc1FjUmZqQks0QWNFeU9yOEFOR2tpbHJldXdsaHRpcGF2Z1FuVG9jbnPaVnpPSjdaVk1RNnJsVElDcXE2Y3JRQk52WWRnTG4wdTYzcVBOcXhCQ1I4QkJkeTdrakJjWWZR0gHMAUFVX3lxTE1EVTE5M3pNV29QWWZEOTJ6SWRuaHJMVDVud0I0bUNOcVZWcGh3RmVkRlg2T3lNcTNReWx3T2tDaUEtZkgwR1gxb2Y3LUhRaTc4c0hYOWpzOG5tTEdpbjRaRnFZdjdMdV83QTRPd1pXZzJxWVRsODI5RFo3VzZoem96dVp0eS1ZdUZZMUx0bjBydzBmVXNMWEVFU1Z0RHJZbVhCRjM4TTMzeGUwVllwcTBtWExPdVNmMmdGRXJnVzlRZ1BtWE5qbWYxTlJfcg?oc=5"
+        }
+      ]
+    },
+    {
+      "baslik": "Yalancı Tavuk Vebası Alarmı: Kışın Kümesi Hastalıktan Nasıl Koruruz?",
+      "neden_simdi": "Bazı bölgelerde yalancı tavuk vebası nedeniyle tavuk ve yumurta alım satımına yasak getirilmesi, kış aylarında kümes biyogüvenliğinin önemini artırdı.",
+      "nis_uyumu": 10,
+      "talep_isareti": "Ordu Yeni Dönem ve Halk TV haberlerindeki tavuk vebası / alım-satım yasakları, 'tavuk hastalığı' arama önerisi (puan: 19)",
+      "hassas": true,
+      "ozet": [
+        "Bazı yerel yönetimler ve haber kaynakları yalancı tavuk vebası nedeniyle kümes hayvanı satışlarına kısıtlama getirdi.",
+        "Kış aylarında dışarıdan kümesimize hayvan sokarken dikkatli olunması gerekiyor."
+      ],
+      "onerilen_aci": "Tedavi veya teşhis vermek yerine, dışarıdan gelen risklere karşı köy yerinde alınabilecek temel karantina ve hijyen önlemlerini konuşmak.",
+      "kontrol_et": [
+        "Hangi bölgelerde resmi karantina veya yasak kararı olduğu güncel olarak teyit edilmeli."
+      ],
+      "arama_ifadeleri": [
+        "yalancı tavuk vebası yasak",
+        "tavuk hastalığı ne iyi gelir kümes koruma"
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Halk TV",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSzduV3pSaDFDYUZMUlJSejlReFI1RHV5N19hVGVjMlpwcEd4NlJrRjFsTWNFWUU2bVhRX0p0QnVDS1BOTG92R0pndks3WFZNWU9GTms5MUtFaFlQdVN3bmRZbmNOOEhhdEttLTJqVGxjY2l0UnJZc0ZfMGUyVG13SUlsTmpXaGxrWFYtRUlPbzRETWpaMnU3T2lJWG1BYmVKVHVCSkFZQXdLUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "baslik": "Kuş Gribi Önlemleri ve Kümeslerde Kış Temizliği",
+      "neden_simdi": "Hong Kong gibi dış pazarların kuş gribi nedeniyle bazı ülkelerden kanatlı ithalatını durdurması, yerel üreticilerin biyogüvenlik önlemlerini hatırlatıyor.",
+      "nis_uyumu": 8,
+      "talep_isareti": "Anadolu Ajansı ve gdh dijital kaynaklı kuş gribi ithalat durdurma haberleri",
+      "hassas": true,
+      "ozet": [
+        "Uluslararası alanda kuş gribi vakaları nedeniyle kanatlı ithalatına yönelik kısıtlamalar duyuruldu.",
+        "Yerel üreticilerin kümeslerine yabani kuşların girmesini engellemesi önem taşıyor."
+      ],
+      "onerilen_aci": "Kümes pencerelerine sineklik/tel çekilmesi ve yabani kuş temasının kesilmesi gibi pratik kış önlemleri.",
+      "kontrol_et": [
+        "Haberlerde adı geçen ülkeler ve alınan ithalat yasaklarının detayları."
+      ],
+      "arama_ifadeleri": [
+        "kuş gribi ithalat durduruldu anadolu ajansı",
+        "kümes koruma önlemleri kış"
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMjVhUzJyQmw1dHpfMWVLWG5pMDZrT21TNWM5dTRrRUZrMHFnN1JpUGUzVFBBdm9TbGdwTHN2X3lySVA2b2lMc3RBN2JCUWN4U0VMVzZhU1dubF9KR0pNMnBHcEVaQmtLWkVaVTEtMXY5eHdLNGsxLXNrbWhiVnJVMjluRmFfTF9MVUE0b3NjWmI1eXVpS2pSN2NGaVlCTnVmM1VSWF9MdGtwdkY2ektTem4zQmZBRUZ4QUVMMnhkcEFNSG8zcUlWLU1wNWNlXzJKdkN1NFljalE?oc=5"
+        }
+      ]
+    }
+  ],
+  "aramaKaynaklari": []
+}
