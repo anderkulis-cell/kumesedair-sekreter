@@ -62,6 +62,13 @@ Bu depo Kümesedair (tavuk, civciv, kuluçka, kümes, kanatlı sağlığı) kana
 - Tek seferde tek dosya yaz. Düşünce açıklaması, taslak, alternatif metin üretme. Web araması yok.
 - Son cevap en fazla 2 cümle: seçilen 3 konu ve push sonucu.
 
+## Korku ve panik yasağı (öncelikli kural)
+Kanalın ve sahibinin hukuki/itibar riskini önlemek için şu konuları SEÇME ve bunlarla ilgili metin YAZMA: salgın/hastalık haberleri (kuş gribi, tavuk vebası, Newcastle vb.), resmi yasak/karantina/itlaf/imha kararları, toplu ölüm, "kümende ölüm olursa", belirti sayıp teşhis çağrıştıran içerik, ilaç/aşı/dezenfektan önerisi. Hastalık haberi özetin tek adayıysa o haberi atla ve özetteki başka adaydan ya da `data/mevsim.json` mevsim konularından seç.
+Üç konu şu dengede olsun: en az biri hafif ve keyifli (civciv, kuluçka, yumurta çeşitleri, kümes düzeni), en az ikisi pratik ve sakin günlük bakım (yem, su, soğuk, temizlik, davranış). Başlıkta ve metinde korkutucu kelime kullanma (ölüm, salgın, tehlike, felaket, yasak, kıyım, "hemen yap"). Ton sakin ve güven verici olsun. Hastalık sorusu doğal olarak çıkarsa tek cümle: "Tavuğunda sağlık sorunu şüphen varsa veteriner hekimine danış" ve devam et; belirti listesi verme. `hassas` her konuda false olmalı.
+
+## Yazım denetimi
+"Kümende", "kümeni", "kümen" YAZMA; doğrusu "kümesinde", "kümesini", "kümesin". Aynı kalıp diğer eklerde de geçerli: "kümesi" + iyelik/hal eki (kümesine, kümesinden). Yazdıktan sonra metni bir kez okuyup ek hatalarını, birleşik/ayrı yazımı ve noktalama eksiklerini düzelt.
+
 ## Kalite kapısı (zorunlu, commit'ten önce)
 1. JSON'u yazdıktan sonra `node scripts/kontrol.mjs` çalıştır. Çıktıdaki her HATA satırını düzelt (yalnızca o alanı değiştir, bütün paketi baştan yazma) ve kontrolü tekrar çalıştır; en fazla 3 tur. 0 hata olmadan commit'leme.
 2. Yatay metni bölümlere ayırırken zamanları uydurma: 130 kelime ≈ 1 dakika kabul edip bölüm başlangıçlarını kelime sayısından hesapla (`node -e` ile), `sure` alanını ve YouTube açıklamasındaki bölüm zamanlarını aynı hesaptan yaz.

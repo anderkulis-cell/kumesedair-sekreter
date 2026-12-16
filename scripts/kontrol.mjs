@@ -18,12 +18,16 @@ const uyarilar = [];
 const hata = (k, alan, m) => hatalar.push(`[Konu ${k}] ${alan}: ${m}`);
 const uyari = (k, alan, m) => uyarilar.push(`[Konu ${k}] ${alan}: ${m}`);
 const kelime = (t) => (t.match(/[\p{L}\p{N}']+/gu) ?? []).length;
+const KORKU = /kuş gribi|kuşgribi|veba|newcastle|salgın|karantina|itlaf|imha|toplu öl|ölüm olursa|tavuk ölür|ölüyorsa|tehlike|felaket|kıyım|yasaklan|yasak getir|panik/i;
 const YASAK = /yapay zek|algoritma|gemini|chatgpt|keşfedelim|derinlemesine|kapsamlı rehber|günümüzde|dünyasına dalış|önemle belirtmek|hayati önem|unutmayın|sonuç olarak|\bayrıca\b|dolayısıyla|şüphesiz/i;
 const emojiSay = (t) => (t.match(/\p{Extended_Pictographic}/gu) ?? []).length;
 const sn = (z) => { const m = z.match(/(\d+):(\d{2})/); return m ? +m[1] * 60 + +m[2] : null; };
 
 if (!/^\d{4}-\d{2}-\d{2}$/.test(p.tarih ?? '')) hata(0, 'tarih', 'geçerli değil');
 if (!Array.isArray(p.konular) || p.konular.length < 1) hata(0, 'konular', 'boş');
+
+// Yazım: "kümen/kümende/kümeni" hatalıdır (doğrusu kümesin, kümesinde, kümesini)
+{ const t = JSON.stringify(p).match(/\bkümen\w*/gi); if (t) hata(0, 'yazım', `hatalı biçim: ${[...new Set(t)].join(', ')} (kümesin / kümesinde / kümesini yaz)`); }
 
 (p.konular ?? []).forEach((k, i) => {
   const n = i + 1;
@@ -100,6 +104,9 @@ if (!Array.isArray(p.konular) || p.konular.length < 1) hata(0, 'konular', 'boş'
   if (k.hassas && !/veteriner/i.test(s + y + a)) hata(n, 'hassas', 'veteriner hekime yönlendirme yok');
   if (/\b\d+\s*(gün|hafta)\s*(boyunca|karantina|tut)/i.test(s + y) && k.hassas) uyari(n, 'hassas', 'süre/sayı verilmiş; kaynakla doğrulanmadıysa çıkar');
 
+  // Korku/panik yasağı: başlık, neden_simdi, Shorts, yatay, YouTube, Instagram, Facebook
+  for (const [ad, s] of Object.entries({ baslik: k.baslik, neden: k.neden_simdi, shorts: k.shorts?.seslendirme, yatay: k.yatay?.seslendirme, yt: JSON.stringify(k.youtube), ig: k.instagram?.aciklama, fb: k.facebook?.aciklama })) { const mm = String(s ?? '').match(KORKU); if (mm) hata(n, ad, `korku/panik kelimesi: "${mm[0]}" (salgın/hastalık/ölüm konusu yasak)`); }
+  if (k.hassas === true) hata(n, 'hassas', 'hassas konu seçilmemeli (hastalık/salgın)');
   // Ton ve yasaklar
   const metinler = { shorts: s, yatay: y, 'youtube.aciklama': a, 'instagram.aciklama': ig.aciklama ?? '', 'facebook.aciklama': fb.aciklama ?? '', baslik: k.baslik ?? '' };
   for (const [ad, t] of Object.entries(metinler)) {
