@@ -20,7 +20,7 @@ Bu depo Kümesedair (tavuk, civciv, kuluçka, kümes, kanatlı sağlığı) kana
     "hassas": false,
     "kaynaklar": [{"ad": "", "url": ""}],
     "shorts": {"sure": "40-55 sn", "seslendirme": "..."},
-    "yatay": {"sure": "6-8 dk", "seslendirme": "..."},
+    "yatay": {"sure": "yaklaşık 3,5 dk", "seslendirme": "..."},
     "kapak": {"yazi": "3-6 kelime", "promptlar": ["görsel üretim istemi 1", "istem 2"]},
     "youtube": {"basliklar": ["alternatif 1", "alternatif 2"], "aciklama": "...", "etiketler": ["8-12 arama ifadesi"], "sabit_yorum": "tek soru"},
     "instagram": {"aciklama": "...", "hashtag": ["#a", "#b", "#c"]},
@@ -29,7 +29,7 @@ Bu depo Kümesedair (tavuk, civciv, kuluçka, kümes, kanatlı sağlığı) kana
   }]
 }
 ```
-`yatay` yalnızca **1. konu** için doludur; diğer konularda `null` (token tasarrufu; kullanıcı isterse sonra yazılır).
+`yatay` **her konu için zorunludur** (3 konunun üçünde de, her biri 800-1300 kelime, yani 6-10 dk). `null` bırakma.
 
 ## Yazım kuralları
 
@@ -45,10 +45,10 @@ Bu depo Kümesedair (tavuk, civciv, kuluçka, kümes, kanatlı sağlığı) kana
 **Yasak (yapay zekâ kokusu):** "yapay zeka", "algoritma", "Gemini", "ChatGPT" metinde hiç geçmesin. Şu kalıpları kullanma: "keşfedelim", "derinlemesine", "kapsamlı rehber", "günümüzde", "dünyasına dalış", "önemle belirtmek gerekir", "hayati önem taşır", "unutmayın", "sonuç olarak", "ayrıca", "dolayısıyla", "şüphesiz", "bu videoda ... ele alacağız". Art arda ünlem, madde işareti gibi konuşma, "Tabii ki!" yok. Emoji en fazla 1-2. Cümleleri kısa tut, nokta = nefes; her cümle farklı uzunlukta olsun.
 
 **Zorunlu kapanış (her Shorts'un son cümlesi, istisnasız):** konuya uygun tek soru + "Yorumlara yaz; beğen, kaydet, kanala abone ol." Üç konunun üçünde de olacak.
-**Yatay metin uzunluğu:** en az 450 kelime (yaklaşık 4-5 dk; 130 kelime ≈ 1 dk kabul et). Bölüm zamanlarını kelime sayına göre hesapla, uydurma. `sure` alanına gerçek süreyi yaz.
+**Yatay metin uzunluğu:** 800-1300 kelime (130 kelime ≈ 1 dk, yani 6-10 dk). 6-8 bölüm yaz; dolgu cümle ekleme, uzunluğu somut örnek, adım adım anlatım, yapılmaması gerekenler ve çekim notlarıyla kazan. Shorts 40-55 sn kalır. Bölüm zamanlarını kelime sayına göre hesapla, uydurma. `sure` alanına gerçek süreyi yaz.
 **Açık vaat:** "sonda söyleyeceğim" dediysen o şeyi gerçekten sonda söyle; ortada listeleyip sonra vaat etme. Anlamsız ya da süs cümle yazma ("o yeni yılın hikâyesi" gibi); her cümle ya bilgi verir ya soru sorar.
 
-**Biçim:** Shorts ~100-130 kelime (40-55 sn). Yatay bölümlere ayrılmış, her bölümün yaklaşık zamanı yazılı. Çekim/görüntü notu `( … )` içinde.
+**Biçim:** Shorts ~100-130 kelime (40-55 sn). Her konunun yatay metni bölümlere ayrılmış, her bölümün yaklaşık zamanı yazılı. Çekim/görüntü notu `( … )` içinde.
 
 **Doğruluk:** Sağlıkta teşhis/tedavi/doz yazma; "veteriner hekime danış" notu ekle; `hassas: true`. Sayı ve süreyi yalnızca kaynaklı olgudan al. Emin olmadığın şeyi metne koyma, `kontrol_et`e yaz.
 

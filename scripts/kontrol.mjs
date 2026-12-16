@@ -50,12 +50,11 @@ if (!Array.isArray(p.konular) || p.konular.length < 1) hata(0, 'konular', 'boş'
   if (!/^\S[^.?!]{0,200}[.?!]/.test(s)) uyari(n, 'shorts giriş', 'ilk cümle çok uzun');
 
   // Yatay: yalnızca 1. konuda dolu olmalı
-  if (n === 1) {
-    if (!y) hata(n, 'yatay', '1. konuda yatay metin zorunlu');
-  } else if (k.yatay) uyari(n, 'yatay', 'yalnızca 1. konu için yazılmalı (token tasarrufu)');
+  if (!y) hata(n, 'yatay', 'yatay metin her konuda zorunlu (en az 800 kelime, 6-10 dk)');
   if (y) {
     const yk = kelime(y);
-    if (yk < 450) hata(n, 'yatay', `${yk} kelime; en az 450 olmalı`);
+    if (yk < 800) hata(n, 'yatay', `${yk} kelime; en az 800 olmalı (6-10 dk)`);
+    if (yk > 1400) hata(n, 'yatay', `${yk} kelime; en fazla 1400 olmalı (10 dk üstü)`);
     if (!/beğen/i.test(y) || !/abone/i.test(y)) hata(n, 'yatay', 'beğen/abone çağrısı yok');
     if ((y.match(/beğen/gi) ?? []).length < 2 || (y.match(/abone/gi) ?? []).length < 2) hata(n, 'yatay', 'beğen/abone hem başta hem sonda olmalı (en az 2 kez)');
     if ((y.match(/\?/g) ?? []).length < 2) hata(n, 'yatay', 'en az 2 soru (yorum çağrısı) olmalı');
@@ -88,7 +87,7 @@ if (!Array.isArray(p.konular) || p.konular.length < 1) hata(0, 'konular', 'boş'
   if (hs.length > 3) hata(n, 'youtube.aciklama', `${hs.length} hashtag; en fazla 3`);
   if (a.trim() && !/#[\p{L}\p{N}_]+\s*$/u.test(a.trim())) hata(n, 'youtube.aciklama', 'hashtagler en sonda olmalı');
   if (!/\?/.test(yt.sabit_yorum ?? '')) hata(n, 'youtube.sabit_yorum', 'soru olmalı');
-  if (k.yatay && !/\b0:00\b/.test(a)) hata(n, 'youtube.aciklama', 'yatay video için bölüm zamanları (0:00 ...) yok');
+  if (!/\b0:00\b/.test(a)) hata(n, 'youtube.aciklama', 'yatay video için bölüm zamanları (0:00 ...) yok');
 
   // Instagram / Facebook
   if (!Array.isArray(ig.hashtag) || ig.hashtag.length < 1 || ig.hashtag.length > 3) hata(n, 'instagram.hashtag', '1-3 hashtag olmalı');
