@@ -1,0 +1,32 @@
+{
+  "tarih": "2026-12-16",
+  "ornek": true,
+  "konular": [
+    {
+      "baslik": "Kışın tavuk suluğu donarsa ne yapmalı?",
+      "neden_simdi": "ÖRNEK VERİ. Soğuk dalgası haberleri ve 'tavuk suluğu donması' aramaları kışın artıyor.",
+      "hassas": false,
+      "kaynaklar": [{ "ad": "Örnek kaynak", "url": "https://example.com" }],
+      "shorts": { "sure": "45 sn", "seslendirme": "Sabah kümese gittin, suluk buz kesmiş.\nTavuk bütün gün susuz kalırsa yumurtası düşer.\n(suluğu gösteren yakın çekim)\nÇözüm pahalı değil: suluğu gece içeri al, sabah ılık suyla doldur.\nİşin kolayı: koyu renkli kap kullan, güneşi daha iyi tutar.\nSen suluğu nasıl donmaktan koruyorsun? Yorumlara yaz." },
+      "yatay": { "sure": "6 dk", "seslendirme": "ÖRNEK: Yatay metin bu konuda yazıldıysa burada görünür." },
+      "kapak": { "yazi": "Suluk Dondu mu?", "promptlar": ["Dikey 9:16, karlı sabah, kümes önünde buz tutmuş metal suluk, doğal ışık, metinsiz, tek net odak", "Yatay 16:9, aynı sahne, solda boş alan"] },
+      "youtube": { "basliklar": ["Tavuk Suluğu Donarsa Ne Yapmalı? Kışın İşe Yarayan 3 Yol", "Kışın Tavuk Suluğu Donmasın: Basit Çözümler"], "aciklama": "Kışın suluk donunca tavuklar susuz kalır.\n\nBu video bilgilendirme amaçlıdır.\n\n#tavuk #kümes #kış", "etiketler": ["tavuk suluğu donması", "kışın tavuk bakımı", "kümes kış hazırlığı"], "sabit_yorum": "Sen kışın suluğu nasıl donmaktan koruyorsun?" },
+      "instagram": { "aciklama": "Kışın suluk donunca ne yapıyorsun? Kaydet, lazım olur.", "hashtag": ["#tavuk", "#kışbakımı", "#kümesedair"] },
+      "facebook": { "aciklama": "Kışın suluk donarsa tavuklar susuz kalır. Basit bir çözüm paylaştım." },
+      "kontrol_et": ["ÖRNEK: Bu bir deneme verisidir, gerçek bilgi değildir."]
+    },
+    {
+      "baslik": "ÖRNEK: Tavuklar neden yumurtlamaz?",
+      "neden_simdi": "ÖRNEK VERİ. Arama önerilerinde en üst sırada.",
+      "hassas": true,
+      "kaynaklar": [],
+      "shorts": { "sure": "50 sn", "seslendirme": "ÖRNEK shorts metni." },
+      "yatay": null,
+      "kapak": { "yazi": "Yumurta Neden Yok?", "promptlar": [] },
+      "youtube": { "basliklar": ["ÖRNEK başlık"], "aciklama": "ÖRNEK", "etiketler": [], "sabit_yorum": "" },
+      "instagram": { "aciklama": "ÖRNEK", "hashtag": ["#tavuk"] },
+      "facebook": { "aciklama": "ÖRNEK" },
+      "kontrol_et": []
+    }
+  ]
+}

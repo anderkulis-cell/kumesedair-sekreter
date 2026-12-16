@@ -15,7 +15,9 @@
   header { background:var(--yesil); color:#fff; padding:14px 16px; padding-top:calc(14px + env(safe-area-inset-top)); position:sticky; top:0; z-index:5; }
   header h1 { margin:0; font-size:19px; }
   header .alt { font-size:13px; opacity:.85; }
-  select { margin-top:8px; width:100%; font-size:16px; padding:8px; border-radius:8px; border:0; }
+  .gunler { display:flex; gap:8px; margin-top:10px; overflow-x:auto; }
+  .gunler button { flex:0 0 auto; background:rgba(255,255,255,.18); color:#fff; border-radius:99px; padding:6px 14px; min-height:36px; font-size:15px; }
+  .gunler button.secili { background:#fff; color:var(--yesil); font-weight:700; }
   main { padding:12px; max-width:760px; margin:0 auto; }
   .bos { text-align:center; color:var(--soluk); padding:40px 16px; }
   details.konu { background:var(--kart); border:1px solid var(--cizgi); border-radius:14px; margin:0 0 12px; overflow:hidden; }
@@ -44,12 +46,12 @@
 <header>
   <h1>Kümesedair Sekreter</h1>
   <div class="alt" id="alt">Yükleniyor…</div>
-  <select id="gunSec" aria-label="Gün seç" hidden></select>
+  <div class="gunler" id="gunler" role="tablist" aria-label="Gün seç"></div>
 </header>
 <main id="ana"></main>
 <div class="toast" id="toast"></div>
 <script>
-const ana = document.getElementById('ana'), alt = document.getElementById('alt'), sec = document.getElementById('gunSec'), toast = document.getElementById('toast');
+const ana = document.getElementById('ana'), alt = document.getElementById('alt'), gunlerEl = document.getElementById('gunler'), toast = document.getElementById('toast');
 const DURUM_ADI = { yaptim: 'Yaptım', sonra: 'Sonra', atla: 'Atla' };
 const durumlar = JSON.parse(localStorage.getItem('sekreterDurum') || '{}');
 
@@ -60,6 +62,7 @@ async function kopyala(metin) {
   catch { const t = document.createElement('textarea'); t.value = metin; document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); }
   bildir('Kopyalandı');
 }
+function kisaTarih(g) { return new Date(g + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' }); }
 function tarihYaz(g) { return new Date(g + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', weekday: 'long' }); }
 
 const kopyalanabilirler = [];
@@ -125,9 +128,11 @@ ana.addEventListener('click', (e) => {
   try {
     const { gunler } = await (await fetch('data/index.json', { cache: 'no-cache' })).json();
     if (!gunler?.length) { alt.textContent = 'Henüz paket yok'; ana.innerHTML = '<p class="bos">İlk paket sabah hazırlanınca burada görünür.</p>'; return; }
-    sec.innerHTML = gunler.map((g) => `<option value="${g}">${tarihYaz(g)}</option>`).join('');
-    sec.hidden = gunler.length < 2; sec.onchange = () => gunYukle(sec.value);
-    gunYukle(gunler[0]);
+    const son = gunler.slice(0, 3);
+    gunlerEl.innerHTML = son.map((g) => `<button data-g="${g}" role="tab">${kisaTarih(g)}</button>`).join('');
+    const sec = (g) => { gunlerEl.querySelectorAll('button').forEach((b) => b.classList.toggle('secili', b.dataset.g === g)); gunYukle(g); };
+    gunlerEl.onclick = (e) => { const b = e.target.closest('button'); if (b) sec(b.dataset.g); };
+    sec(son[0]);
   } catch { alt.textContent = 'Bağlantı yok'; ana.innerHTML = '<p class="bos">Veri alınamadı. İnternetini kontrol et.</p>'; }
 })();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

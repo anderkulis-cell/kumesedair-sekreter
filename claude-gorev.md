@@ -44,6 +44,10 @@ Bu depo Kümesedair (tavuk, civciv, kuluçka, kümes, kanatlı sağlığı) kana
 
 **Yasak (yapay zekâ kokusu):** "yapay zeka", "algoritma", "Gemini", "ChatGPT" metinde hiç geçmesin. Şu kalıpları kullanma: "keşfedelim", "derinlemesine", "kapsamlı rehber", "günümüzde", "dünyasına dalış", "önemle belirtmek gerekir", "hayati önem taşır", "unutmayın", "sonuç olarak", "ayrıca", "dolayısıyla", "şüphesiz", "bu videoda ... ele alacağız". Art arda ünlem, madde işareti gibi konuşma, "Tabii ki!" yok. Emoji en fazla 1-2. Cümleleri kısa tut, nokta = nefes; her cümle farklı uzunlukta olsun.
 
+**Zorunlu kapanış (her Shorts'un son cümlesi, istisnasız):** konuya uygun tek soru + "Yorumlara yaz; beğen, kaydet, kanala abone ol." Üç konunun üçünde de olacak.
+**Yatay metin uzunluğu:** en az 450 kelime (yaklaşık 4-5 dk; 130 kelime ≈ 1 dk kabul et). Bölüm zamanlarını kelime sayına göre hesapla, uydurma. `sure` alanına gerçek süreyi yaz.
+**Açık vaat:** "sonda söyleyeceğim" dediysen o şeyi gerçekten sonda söyle; ortada listeleyip sonra vaat etme. Anlamsız ya da süs cümle yazma ("o yeni yılın hikâyesi" gibi); her cümle ya bilgi verir ya soru sorar.
+
 **Biçim:** Shorts ~100-130 kelime (40-55 sn). Yatay bölümlere ayrılmış, her bölümün yaklaşık zamanı yazılı. Çekim/görüntü notu `( … )` içinde.
 
 **Doğruluk:** Sağlıkta teşhis/tedavi/doz yazma; "veteriner hekime danış" notu ekle; `hassas: true`. Sayı ve süreyi yalnızca kaynaklı olgudan al. Emin olmadığın şeyi metne koyma, `kontrol_et`e yaz.
@@ -57,6 +61,13 @@ Bu depo Kümesedair (tavuk, civciv, kuluçka, kümes, kanatlı sağlığı) kana
 - Dosyaları baştan sona tekrar okuma, yazdığın JSON'u tekrar açıp kontrol etme; `node -e "JSON.parse(...)"` ile yalnızca geçerliliğini doğrula.
 - Tek seferde tek dosya yaz. Düşünce açıklaması, taslak, alternatif metin üretme. Web araması yok.
 - Son cevap en fazla 2 cümle: seçilen 3 konu ve push sonucu.
+
+## Kalite kapısı (zorunlu, commit'ten önce)
+1. JSON'u yazdıktan sonra `node scripts/kontrol.mjs` çalıştır. Çıktıdaki her HATA satırını düzelt (yalnızca o alanı değiştir, bütün paketi baştan yazma) ve kontrolü tekrar çalıştır; en fazla 3 tur. 0 hata olmadan commit'leme.
+2. Yatay metni bölümlere ayırırken zamanları uydurma: 130 kelime ≈ 1 dakika kabul edip bölüm başlangıçlarını kelime sayısından hesapla (`node -e` ile), `sure` alanını ve YouTube açıklamasındaki bölüm zamanlarını aynı hesaptan yaz.
+3. Her YouTube açıklaması tam olarak 3 hashtag ile biter. Her konunun `kontrol_et` listesi dolu olsun.
+4. Tekrar kontrolü açıya da bakar: son 7 günde işlenmiş bir alt konuyu (ör. "yeni hayvanı sürüye katma", "suluk donması") aynı açıyla önerme; aday tek seçenekse açıyı belirgin şekilde değiştir.
+5. Önceki videolara atıf yapma ("dünkü videoda anlatmıştım" gibi); hangi videoların çekildiği bilinmiyor. "Sıradaki videoda…" merakı yalnızca genel bir söz olsun ve `kontrol_et`e "bu cümleyi gerçek sıradaki videona göre değiştir" notu eklensin.
 
 ## Bitiş
 `data/paket/BUGÜN.json` ve `data/index.json` değişikliklerini `main` dalına commit'le ve push'la (mesaj: `paket BUGÜN`).
