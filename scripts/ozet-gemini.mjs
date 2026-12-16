@@ -52,6 +52,7 @@ GÖREV:
 1. Kümesedair'e gerçekten uyan EN FAZLA 5 aday konu seç. Alakasız genel trendleri (ünlü, spor, siyaset) alma; ancak bir kümes/tavuk bağlantısı doğal ve dürüstse alabilirsin.
 2. Web araması yapamıyorsun. YALNIZCA yukarıdaki ham veriye ve kesin bildiğin genel bilgiye dayan. Emin olmadığın olguyu yazma; "ozet" maddelerini kısa tut, kaynağı haber bağlantısıysa "kaynaklar"a ekle, yoksa kaynak listesini boş bırak.
 2b. SALGIN/HASTALIK HABERLERİNİ (kuş gribi, veba, Newcastle vb.), resmi yasak/karantina kararlarını, toplu ölümü ve belirti/teşhis konularını ADAY YAPMA; korku ve panik yaratabilecek hiçbir konu önerme. Sakin günlük bakım, mevsim, yumurta, civciv, kuluçka, kümes düzeni konularını seç; adayların en az biri hafif ve keyifli olsun.
+2c. Haber ya da kurum açıklamasına dayanan aday için "kaynaklar" alanına YALNIZCA ham veride gerçekten geçen bağlantıları yaz; resmi kurum (kaymakamlık, valilik, tarım müdürlüğü, bakanlık, TÜİK) adresi yoksa o haberi aday yapma. Bağlantı ya da kurum adı uydurma.
 3. Sayı, doz, tedavi süresi, ilaç adı UYDURMA. Teşhis/tedavi önerme; sağlıkla ilgiliyse hassas=true yaz. Doğrulanması gereken her şeyi "kontrol_et" alanına yaz.
 4. Daha önce yapılan konuların aynısını önerme; yeni bir açı bulabiliyorsan açıyı belirt.
 

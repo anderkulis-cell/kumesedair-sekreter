@@ -19,7 +19,7 @@ const hata = (k, alan, m) => hatalar.push(`[Konu ${k}] ${alan}: ${m}`);
 const uyari = (k, alan, m) => uyarilar.push(`[Konu ${k}] ${alan}: ${m}`);
 const kelime = (t) => (t.match(/[\p{L}\p{N}']+/gu) ?? []).length;
 const KORKU = /kuş gribi|kuşgribi|veba|newcastle|salgın|karantina|itlaf|imha|toplu öl|ölüm olursa|tavuk ölür|ölüyorsa|tehlike|felaket|kıyım|yasaklan|yasak getir|panik/i;
-const YASAK = /yapay zek|algoritma|gemini|chatgpt|keşfedelim|derinlemesine|kapsamlı rehber|günümüzde|dünyasına dalış|önemle belirtmek|hayati önem|unutmayın|sonuç olarak|\bayrıca\b|dolayısıyla|şüphesiz/i;
+const YASAK = /ben veteriner değilim|teşhis koymam|teşhis koymak bende değil|yapay zek|algoritma|gemini|chatgpt|keşfedelim|derinlemesine|kapsamlı rehber|günümüzde|dünyasına dalış|önemle belirtmek|hayati önem|unutmayın|sonuç olarak|\bayrıca\b|dolayısıyla|şüphesiz/i;
 const emojiSay = (t) => (t.match(/\p{Extended_Pictographic}/gu) ?? []).length;
 const sn = (z) => { const m = z.match(/(\d+):(\d{2})/); return m ? +m[1] * 60 + +m[2] : null; };
 
@@ -41,16 +41,27 @@ if (!Array.isArray(p.konular) || p.konular.length < 1) hata(0, 'konular', 'boş'
   }
   if (typeof k.hassas !== 'boolean') hata(n, 'hassas', 'true/false olmalı');
   if (!Array.isArray(k.kaynaklar)) hata(n, 'kaynaklar', 'dizi olmalı');
+  // Haber/kurum açıklaması içeren metin için resmi kaynak zorunlu
+  { const tum = [k.baslik, k.shorts?.seslendirme, k.yatay?.seslendirme, JSON.stringify(k.youtube)].join(' ');
+    const HABER = /kaymakamlı|valiliğ|valilik|müdürlüğü(nün)?\s+(açıklama|duyur)|bakanlığ\w*\s+(açıkla|duyur)|haberlerde|haberine göre|resmi açıklama|açıklama yaptı|duyurdu|karar aldı|TÜİK|Resmî? Gazete/i;
+    if (HABER.test(tum)) {
+      const ks = Array.isArray(k.kaynaklar) ? k.kaynaklar : [];
+      const resmi = ks.filter((x) => /^https:\/\/[^ ]+/.test(x.url ?? '') && /\.gov\.tr|resmigazete|tuik\.gov|bakanlik|valilik|kaymakamlik/i.test(x.url ?? ''));
+      if (!resmi.length) hata(n, 'kaynaklar', 'metinde haber/kurum açıklaması var ama resmi kaynak (.gov.tr bağlantısı) yok: haberi çıkar ya da resmi kaynağı ekle');
+      if (!/Kaynak/i.test(k.youtube?.aciklama ?? '') || !resmi.every((x) => (k.youtube?.aciklama ?? '').includes(x.url))) hata(n, 'youtube.aciklama', 'haber içeren konuda "Kaynak: kurum – bağlantı" satırı (tüm resmi bağlantılarla) olmalı');
+    } else if (!/Kaynak/i.test(k.youtube?.aciklama ?? '')) hata(n, 'youtube.aciklama', '"Kaynak:" satırı yok');
+  }
   if (!Array.isArray(k.kontrol_et) || !k.kontrol_et.length) hata(n, 'kontrol_et', 'en az 1 madde olmalı');
 
   // Shorts
   const sk = kelime(s);
-  if (sk < 85 || sk > 140) hata(n, 'shorts', `${sk} kelime; 85-140 olmalı`);
+  if (sk < 80 || sk > 140) hata(n, 'shorts', `${sk} kelime; 80-140 olmalı`);
   const son = s.slice(-260);
-  if (!/beğen/i.test(son) || !/kaydet/i.test(son) || !/abone/i.test(son)) hata(n, 'shorts kapanış', 'son cümlelerde "beğen, kaydet, abone ol" üçü de olmalı');
+  if (!/beğen/i.test(son) || !/kaydet|kaydedin/i.test(son) || !/abone/i.test(son)) hata(n, 'shorts kapanış', 'son cümlelerde "beğen, kaydet, abone ol" üçü de olmalı');
   if (!/\?/.test(son)) hata(n, 'shorts kapanış', 'sonda yorum sorusu (?) yok');
   if (/^(merhaba|selam|herkese|arkadaşlar|hoş geldin)/i.test(s)) hata(n, 'shorts giriş', 'selamlamayla başlıyor');
-  if (!/\(kendi [^)]*(anlat|göster)/i.test(s)) uyari(n, 'shorts', '"(kendi deneyimini anlat)" notu yok');
+  if (/(^|[^\p{L}])(sen|sana|senin|seni|sende)([^\p{L}]|$)/iu.test(s)) hata(n, 'shorts', '"siz" hitabı kullan; sen/sana/senin yok');
+  if (/\([^)]{5,}\)/.test(s)) hata(n, 'shorts', 'parantez içi çekim notu olmamalı');
   if (!/^\S[^.?!]{0,200}[.?!]/.test(s)) uyari(n, 'shorts giriş', 'ilk cümle çok uzun');
 
   // Yatay: yalnızca 1. konuda dolu olmalı
@@ -59,17 +70,15 @@ if (!Array.isArray(p.konular) || p.konular.length < 1) hata(0, 'konular', 'boş'
     const yk = kelime(y);
     if (yk < 800) hata(n, 'yatay', `${yk} kelime; en az 800 olmalı (6-10 dk)`);
     if (yk > 1400) hata(n, 'yatay', `${yk} kelime; en fazla 1400 olmalı (10 dk üstü)`);
-    if (!/beğen/i.test(y) || !/abone/i.test(y)) hata(n, 'yatay', 'beğen/abone çağrısı yok');
-    if ((y.match(/beğen/gi) ?? []).length < 2 || (y.match(/abone/gi) ?? []).length < 2) hata(n, 'yatay', 'beğen/abone hem başta hem sonda olmalı (en az 2 kez)');
-    if ((y.match(/\?/g) ?? []).length < 2) hata(n, 'yatay', 'en az 2 soru (yorum çağrısı) olmalı');
-    if (!/sıradaki video/i.test(y)) hata(n, 'yatay', '"sıradaki videoda…" merak cümlesi yok');
-    const zamanlar = [...y.matchAll(/\[(\d+:\d{2})/g)].map((m) => sn(m[1]));
-    if (zamanlar.length < 4) hata(n, 'yatay', 'en az 4 bölüm zamanı [m:ss] olmalı');
-    for (let j = 1; j < zamanlar.length; j++) if (zamanlar[j] <= zamanlar[j - 1]) hata(n, 'yatay', 'bölüm zamanları artan olmalı');
+    if (!/beğen/i.test(y) || !/abone/i.test(y)) hata(n, 'yatay', 'beğen/abone çağrısı yok (metinde bir kez doğal geçmeli)');
+    if (!/yorum/i.test(y.slice(-450))) hata(n, 'yatay', 'son paragrafta yorum çağrısı yok');
+    if (/\[\d+:\d{2}|^\s*[-*•] /m.test(y)) hata(n, 'yatay', 'zaman damgası ya da madde işareti olmamalı (düz paragraflar)');
+    if (/\([^)]{5,}\)/.test(y)) hata(n, 'yatay', 'parantez içi çekim notu olmamalı (düz okunacak metin)');
+    if (/(^|[^\p{L}])(sen|sana|senin|seni|sende)([^\p{L}]|$)/iu.test(y)) hata(n, 'yatay', '"siz" hitabı kullan; sen/sana/senin yok');
+    if (y.split(/\n\s*\n/).length < 10) hata(n, 'yatay', 'en az 10 paragraf olmalı (akıcı, bölümlü anlatım)');
     const beklenen = (yk / 130) * 60;
-    if (zamanlar.length && zamanlar.at(-1) > beklenen + 30) hata(n, 'yatay', `son bölüm ${zamanlar.at(-1)} sn'de başlıyor ama ${yk} kelime ≈ ${Math.round(beklenen)} sn; zamanları gerçek uzunluğa göre ver`);
     const sm = String(k.yatay.sure ?? ''); const sureSn = /\d+:\d{2}/.test(sm) ? sn(sm) : parseFloat((sm.match(/\d+(?:[.,]\d+)?/) ?? [''])[0].replace(',', '.')) * 60;
-    if (Number.isFinite(sureSn) && Math.abs(sureSn - beklenen) > beklenen * 0.5) hata(n, 'yatay.sure', `"${k.yatay.sure}" kelime sayısıyla uyuşmuyor (≈ ${(beklenen / 60).toFixed(1)} dk)`);
+    if (Number.isFinite(sureSn) && Math.abs(sureSn - beklenen) > beklenen * 0.35) hata(n, 'yatay.sure', `"${k.yatay.sure}" kelime sayısıyla uyuşmuyor (≈ ${(beklenen / 60).toFixed(1)} dk)`);
   }
 
   // Kapak

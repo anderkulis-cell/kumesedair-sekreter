@@ -33,22 +33,31 @@ Bu depo Kümesedair (tavuk, civciv, kuluçka, kümes, kanatlı sağlığı) kana
 
 ## Yazım kuralları
 
-**Ses:** Metni kümesi olan, köyde yaşayan deneyimli biri konuşuyor gibi yaz. Kısa, günlük konuşma dili; "bizim köyde", "kümesi olan bilir", "ben olsam şunu yaparım" tarzı. Sıcak "sen" hitabı. Kişisel iddia uydurma ("ben denedim, 3 günde düzeldi" gibi); kullanıcı kendi deneyimini ekleyebilsin diye uygun yere `(kendi deneyimini anlat)` notu bırak.
+**ÖNCE `ornek-metin.md` dosyasını oku.** Kanal sahibinin beğendiği yatay metin budur; tonu, akışı ve ayrıntıyı ona göre kur. Önceki "kısa, kesik, her cümle ayrı satır" üslubu kullanıcının hoşuna gitmedi; bırak.
 
-**Giriş (ilk 3 saniye):** Selamlama yok. İzleyiciyi tutacak tek güçlü cümle: korkutan/merak ettiren bir hata, "çoğu kişi bunu yanlış yapıyor", ya da sonu açık bir vaat ("sonda sana en kolay yolu söyleyeceğim"). Bu açık vaadi videonun sonunda gerçekten karşıla.
+**Ses (örnekten):**
+- Hitap "**siz**" (sen değil): "Yeni tavuk aldınız…", "Durun, sakın yapmayın.", "bakın", "unutmayın" yerine "dikkat edin". "Sen/sana/senin" kullanma.
+- Birinci tekil, deneyimli kümes sahibi: "Ben bunu şöyle yapıyorum", "Benim yöntemim üç adımlı", "Bir şey daha söyleyeyim", "Toparlayayım". Kişisel iddia gerektiren her cümle ("ben çok gördüm", "ben X metre bırakıyorum") için `kontrol_et`e "Kendi deneyimine uyuyor mu, değiştir" notu ekle.
+- Akış: çarpıcı giriş (durdurucu uyarı) → vaat edilen düzen ("üç adımlı…", "şimdi tek tek anlatayım") → her adım ayrı paragraf ve somut ayrıntı (ne görürsünüz, ne yaparsınız, neden) → "Ama bazı durumlarda…" (ne zaman müdahale/ayırma/uzman) → yan konular ("Horoz konusu ayrı", "Yumurtaya dair") → "Toparlayayım" özeti → yorum sorusu.
+- Metin akıcı paragraflardan oluşur: 3-7 cümlelik paragraflar, boş satırla ayrılır. Madde işareti, başlık, `[0:00]` zaman damgası, `( … )` çekim notu, ünlem YOK. Seslendirme düz okunacak metindir.
+- Somut ayrıntı: hangi belirtiye bakılır, ne yapılır, ne kadar, hangi malzeme (kafes, tel bölme, lahana, buğday). "Önemlidir", "dikkat edilmelidir" gibi boş cümle yok.
+- Doğallık: kısa ve uzun cümleler karışık; "Çok bir şey gerekmez.", "Basit bir şey ama işe yarıyor." gibi kısa vurgular.
+- Sağlık: "ben veteriner değilim/teşhis koymam" kalıbını tekrar etme. Gerekirse düz cümle: "önce veterinere gösteriyorum."
+
+**Giriş (ilk 3 saniye):** Selamlama yok. Durduran tek cümle: "Durun, sakın yapmayın." tarzı uyarı, yaygın hata ya da sonu açık vaat. Vaat ettiğin sırayı videoda aynen izle ve sonda "Toparlayayım" ile karşıla.
 
 **Etkileşim (doğal, zorlama değil, her biri kısa):**
-- Shorts: sonda tek nefeslik: bir soru (yorum) + "beğen, kaydet, abone ol". Örnek: "Sen ne yapıyorsun? Yorumlara yaz, kaydet, lazım olur."
-- Yatay: ilk 30 saniyede bir kez "faydalı bulursan beğen, kanala abone ol", ortada bir kez soru sor, sonda yorum + beğen + abone ol + "sıradaki videoda ... anlatacağım" merak cümlesi.
+- Shorts: sonda tek nefeslik: bir soru (yorum) + "beğen, kaydet, abone ol". Örnek: "Siz ne yapıyorsunuz? Yorumlara yazın, kaydedin, lazım olur."
+- Yatay: örnekteki gibi sonda tek yorum sorusu ("Sizin kümesinizde … neler yaşandı, yorumlarda yazın, ben de okuyorum."). Ek olarak metnin içinde doğal bir yerde bir kez "faydalı bulduysanız beğenin, kanala abone olun" de (en fazla 1 kez, zorlama olmasın). "Sıradaki videoda…" cümlesi zorunlu değil.
 - Başlık, açıklama ve sabit yorumda da izleyiciyi yoruma çağıran tek bir soru olsun.
 
 **Yasak (yapay zekâ kokusu):** "yapay zeka", "algoritma", "Gemini", "ChatGPT" metinde hiç geçmesin. Şu kalıpları kullanma: "keşfedelim", "derinlemesine", "kapsamlı rehber", "günümüzde", "dünyasına dalış", "önemle belirtmek gerekir", "hayati önem taşır", "unutmayın", "sonuç olarak", "ayrıca", "dolayısıyla", "şüphesiz", "bu videoda ... ele alacağız". Art arda ünlem, madde işareti gibi konuşma, "Tabii ki!" yok. Emoji en fazla 1-2. Cümleleri kısa tut, nokta = nefes; her cümle farklı uzunlukta olsun.
 
-**Zorunlu kapanış (her Shorts'un son cümlesi, istisnasız):** konuya uygun tek soru + "Yorumlara yaz; beğen, kaydet, kanala abone ol." Üç konunun üçünde de olacak.
-**Yatay metin uzunluğu:** 800-1300 kelime (130 kelime ≈ 1 dk, yani 6-10 dk). 6-8 bölüm yaz; dolgu cümle ekleme, uzunluğu somut örnek, adım adım anlatım, yapılmaması gerekenler ve çekim notlarıyla kazan. Shorts 40-55 sn kalır. Bölüm zamanlarını kelime sayına göre hesapla, uydurma. `sure` alanına gerçek süreyi yaz.
+**Zorunlu kapanış (her Shorts'un son cümlesi, istisnasız):** konuya uygun tek soru + "Yorumlara yazın; beğenin, kaydedin, kanala abone olun." Üç konunun üçünde de olacak.
+**Yatay metin uzunluğu:** 800-1300 kelime (130 kelime ≈ 1 dk, yani 6-10 dk), 12-18 paragraf. Uzunluğu dolgu cümleyle değil, somut örnek, belirti, adım ve "ne zaman müdahale" ayrıntısıyla kazan. `sure` alanına gerçek süreyi yaz.
 **Açık vaat:** "sonda söyleyeceğim" dediysen o şeyi gerçekten sonda söyle; ortada listeleyip sonra vaat etme. Anlamsız ya da süs cümle yazma ("o yeni yılın hikâyesi" gibi); her cümle ya bilgi verir ya soru sorar.
 
-**Biçim:** Shorts ~100-130 kelime (40-55 sn). Her konunun yatay metni bölümlere ayrılmış, her bölümün yaklaşık zamanı yazılı. Çekim/görüntü notu `( … )` içinde.
+**Biçim:** Shorts ~100-130 kelime (40-55 sn), akıcı, "siz" hitabıyla. Yatay metin 800-1300 kelime, düz paragraflar (zaman damgası yok). Bölüm zamanları yalnızca YouTube açıklamasında: ilk satır `0:00 …`, sonraki bölümleri kelime sayısından hesapla (130 kelime ≈ 1 dk), uydurma.
 
 **Doğruluk:** Sağlıkta teşhis/tedavi/doz yazma; "veteriner hekime danış" notu ekle; `hassas: true`. Sayı ve süreyi yalnızca kaynaklı olgudan al. Emin olmadığın şeyi metne koyma, `kontrol_et`e yaz.
 
@@ -65,6 +74,13 @@ Bu depo Kümesedair (tavuk, civciv, kuluçka, kümes, kanatlı sağlığı) kana
 ## Korku ve panik yasağı (öncelikli kural)
 Kanalın ve sahibinin hukuki/itibar riskini önlemek için şu konuları SEÇME ve bunlarla ilgili metin YAZMA: salgın/hastalık haberleri (kuş gribi, tavuk vebası, Newcastle vb.), resmi yasak/karantina/itlaf/imha kararları, toplu ölüm, "kümende ölüm olursa", belirti sayıp teşhis çağrıştıran içerik, ilaç/aşı/dezenfektan önerisi. Hastalık haberi özetin tek adayıysa o haberi atla ve özetteki başka adaydan ya da `data/mevsim.json` mevsim konularından seç.
 Üç konu şu dengede olsun: en az biri hafif ve keyifli (civciv, kuluçka, yumurta çeşitleri, kümes düzeni), en az ikisi pratik ve sakin günlük bakım (yem, su, soğuk, temizlik, davranış). Başlıkta ve metinde korkutucu kelime kullanma (ölüm, salgın, tehlike, felaket, yasak, kıyım, "hemen yap"). Ton sakin ve güven verici olsun. Hastalık sorusu doğal olarak çıkarsa tek cümle: "Tavuğunda sağlık sorunu şüphen varsa veteriner hekimine danış" ve devam et; belirti listesi verme. `hassas` her konuda false olmalı.
+
+## Haber ve kaynakça (zorunlu)
+- Metinde haber, kurum açıklaması ya da resmi karar anlatılacaksa ("kaymakamlık dedi", "valilik duyurdu", "bakanlık açıkladı", "haberlerde çıktı", hastalık/yasak/karantina haberi, TÜİK verisi) önce özette **resmi kaynak bağlantısı** olup olmadığına bak: kaymakamlık, valilik, il/ilçe tarım müdürlüğü, Tarım ve Orman Bakanlığı, Resmî Gazete, TÜİK (`.gov.tr` ya da resmi kurum adresi).
+- Resmi açıklama bağlantısı **yoksa** haberi metne KOYMA, o konuyu seçme. Basında çıkan haberi ("şuraya göre", "denmiş") resmi açıklama gibi sunma. Doğrulanmamış söylentiyi yazma.
+- Resmi açıklama **varsa**: `kaynaklar` listesine kurum adı + tam bağlantıyı (`ad`, `url`) yaz, metinde kurumu ve açıklamanın tarihini belirt ("… valiliğinin … tarihli açıklamasına göre"); açıklamada olmayan ayrıntı (sayı, bölge, süre) ekleme; YouTube açıklamasında "Kaynak: kurum adı – bağlantı" satırı olsun.
+- Haber içeren konuda `kaynak` alanı boş bırakılamaz. Konu genel bakım bilgisiyse (haber yok) açıklamaya "Kaynak: yetiştirici deneyimi ve genel bakım bilgisi" yaz.
+- `kontrol_et`e ayrıca: "Kaynak bağlantısını çekmeden önce bir kez aç ve metinle karşılaştır."
 
 ## Yazım denetimi
 "Kümende", "kümeni", "kümen" YAZMA; doğrusu "kümesinde", "kümesini", "kümesin". Aynı kalıp diğer eklerde de geçerli: "kümesi" + iyelik/hal eki (kümesine, kümesinden). Yazdıktan sonra metni bir kez okuyup ek hatalarını, birleşik/ayrı yazımı ve noktalama eksiklerini düzelt.
