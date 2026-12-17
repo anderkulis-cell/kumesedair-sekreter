@@ -1,0 +1,48 @@
+{
+  "tarih": "2026-12-17",
+  "model": "gemini-3.5-flash-lite",
+  "adaylar": [
+    {
+      "baslik": "Kışın Tavuklarda Yem Tüketimi Neden Artar? Vücut Isısını Koruyan Yemleme Düzeni",
+      "neden_simdi": "Kış mevsimindeyiz ve havaların soğumasıyla birlikte köy yerinde en çok merak edilen konulardan biri tavukların yem ve su tüketimidir.",
+      "nis_uyumu": 9,
+      "talep_isareti": "tavuk yemi (20 puan) ve kışın yem tüketimi arama eğilimleri",
+      "hassas": false,
+      "ozet": [
+        "Tavuklar soğuk havalarda vücut sıcaklıklarını korumak için daha fazla enerjiye ihtiyaç duyarlar.",
+        "Kış aylarında yem tüketiminde doğal bir artış gözlemlenmesi normaldir."
+      ],
+      "onerilen_aci": "Geçmişteki 'Kış Soğuğunda Tavuğa Ne Yedirilir?' konusundan farklı olarak, miktar uydurmadan sadece enerji ihtiyacı ve günlük yemleme mantığını samimi köy diliyle anlatmak.",
+      "kontrol_et": [
+        "Kış aylarındaki rasyon değişimlerinde üretici tecrübelerinin yerel bazda doğrulanması."
+      ],
+      "arama_ifadeleri": [
+        "tavuk yemi",
+        "kışın tavuk yemi tüketimi"
+      ],
+      "kaynaklar": []
+    },
+    {
+      "baslik": "Kuluçka Makinesi Hazırlığı: Kışın Başlayan Kuluçka Serüveni",
+      "neden_simdi": "Kış aylarında kuluçka ve civciv aramaları YouTube ve Google üzerinde yüksek ilgi görmeye devam ediyor.",
+      "nis_uyumu": 8,
+      "talep_isareti": "kuluçka makinesi (20 puan) ve civciv (20 puan) arama önerileri",
+      "hassas": false,
+      "ozet": [
+        "Kış mevsiminde kuluçka makinesi çalıştırmak oda sıcaklığı değişimlerinden dolayı dikkat ister.",
+        "Makineyi yerleştirilecek yerin cereyanda kalmaması kuluçka başarısı için önemlidir."
+      ],
+      "onerilen_aci": "Kış ortasında çıkım almanın inceliklerini ve oda ısısı dengesini deneyimli köy ağzıyla paylaşmak.",
+      "kontrol_et": [
+        "Kuluçka odası sıcaklığının mevsim şartlarına göre ideal aralığı."
+      ],
+      "arama_ifadeleri": [
+        "kuluçka makinesi",
+        "civciv",
+        "kuluçka"
+      ],
+      "kaynaklar": []
+    }
+  ],
+  "aramaKaynaklari": []
+}
