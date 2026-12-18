@@ -1,0 +1,87 @@
+{
+  "tarih": "2026-12-18",
+  "model": "gemini-3.5-flash-lite",
+  "adaylar": [
+    {
+      "baslik": "Kışın Tavuklarda Yem Tüketimi Neden Artar? Vücut Isısını Koruyan Doğal Yemleme Düzeni",
+      "neden_simdi": "Aralık ayının soğuk günlerinde tavukların enerji ihtiyacı ve yem tüketimi artıyor; arama trendlerinde yem ve beslenme başlıkları öne çıkıyor.",
+      "nis_uyumu": 10,
+      "talep_isareti": "tavuk yemi, tavuk yemi nasıl yapılır aramaları ve mevsimsel kış yemleme ihtiyacı",
+      "hassas": false,
+      "ozet": [
+        "Kış aylarında düşen sıcaklıkla birlikte tavuklar vücut ısılarını korumak için daha fazla enerji harcar.",
+        "Yem tüketimindeki artış, doğru karbonhidrat ve protein dengesiyle desteklenmelidir."
+      ],
+      "onerilen_aci": "Kışın maliyeti artırmadan, evdeki imkanlarla ve doğal ek gıdalarla tavukların enerji ihtiyacını nasıl karşılarız?",
+      "kontrol_et": [
+        "Kışın verilmemesi gereken veya sakıncalı ev artıkları nelerdir?"
+      ],
+      "arama_ifadeleri": [
+        "kışın tavuk yemi tüketimi",
+        "tavukları kışın neyle beslemeli"
+      ],
+      "kaynaklar": []
+    },
+    {
+      "baslik": "Kışın Aydınlatma Programı ile Yumurta Verimi Nasıl Artırılır?",
+      "neden_simdi": "Günlerin en kısa olduğu kış döneminde, üreticilerin en sık sorduğu konuların başında yumurta veriminin düşmesi ve ışıklandırma geliyor.",
+      "nis_uyumu": 10,
+      "talep_isareti": "tavuklar neden yumurtlamaz ve yumurta tavuğu arama trendleri",
+      "hassas": false,
+      "ozet": [
+        "Kısa kış günlerinde azalan gün ışığı tavukların yumurta üretimini doğrudan etkiler.",
+        "Kümeslerde doğru saatlerde yapılan hafif aydınlatma, salgı bezlerini uyararak verimi destekler."
+      ],
+      "onerilen_aci": "Kümeste elektrik faturasını kabartmadan, köy usulü en pratik aydınlatma ve saat düzeni nasıl kurulur?",
+      "kontrol_et": [
+        "Tavuklar için ideal aydınlatma süresi günlük toplam kaç saat olmalıdır?"
+      ],
+      "arama_ifadeleri": [
+        "kışın kümes aydınlatma programı",
+        "tavuklar kışın neden yumurtlamaz ışık"
+      ],
+      "kaynaklar": []
+    },
+    {
+      "baslik": "Kış Günlerinde Tavuklar İçin Ilık Su ve Doğal Katkı Pratikleri",
+      "neden_simdi": "Aralık ayında sulukların donması ve soğuk su tüketiminin sindirimi yavaşlatması köy yerinde en büyük dertlerden biridir.",
+      "nis_uyumu": 9,
+      "talep_isareti": "tavukların su tüketimi ve kış bakım aramaları",
+      "hassas": false,
+      "ozet": [
+        "Soğuk su içen tavuklar vücut sıcaklıklarını korumak için ekstra enerji harcar.",
+        "Ilık su sunmak hem su tüketimini teşvik eder hem de sindirime yardımcı olur."
+      ],
+      "onerilen_aci": "Köy yerinde elektrikli ısıtıcı kullanmadan sulukların buz tutması nasıl engellenir ve suya ne katılır?",
+      "kontrol_et": [
+        "Suluğa katılabilecek doğal koruyucu veya vitaminler nelerdir?"
+      ],
+      "arama_ifadeleri": [
+        "kışın tavuk suyu donması",
+        "suluk buz tutmaması için ne yapılır"
+      ],
+      "kaynaklar": []
+    },
+    {
+      "baslik": "Kışın Kümeste Havalandırma ve Yalıtım Dengesi: Nem Nasıl Önlenir?",
+      "neden_simdi": "Kışın soğuktan korumak için sıkıca kapatılan kümeslerde biriken nem, solunum yolları için risk oluşturur.",
+      "nis_uyumu": 9,
+      "talep_isareti": "kümes yapımı ve kışın kümes bakımı aramaları",
+      "hassas": false,
+      "ozet": [
+        "Kapalı kalan kümeslerde tavukların solunumu ve dışkısı hızla nem üretir.",
+        "Havasız ve nemli ortam kümes içi sağlığı olumsuz etkiler."
+      ],
+      "onerilen_aci": "Soğuk rüzgarları içeri sokmadan kümesin havası nasıl taze tutulur, köy usulü havalandırma tüyoları nelerdir?",
+      "kontrol_et": [
+        "Kümes havalandırması yapılırken tavuklar doğrudan raım akımına (cereyana) maruz kalmamalıdır."
+      ],
+      "arama_ifadeleri": [
+        "kışın kümes havalandırması nasıl yapılır",
+        "kümes nemi nasıl önlenir"
+      ],
+      "kaynaklar": []
+    }
+  ],
+  "aramaKaynaklari": []
+}
