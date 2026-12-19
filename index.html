@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2e6b3f">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<title>Kümesedair Sekreter</title>
+<style>
+  :root { --yesil:#2e6b3f; --krem:#f6f1e7; --kart:#fffdf8; --yazi:#2a2a24; --soluk:#6f6b5e; --cizgi:#e2dccb; --uyari:#a4531b; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body { margin:0; background:var(--krem); color:var(--yazi); font:17px/1.5 system-ui, sans-serif; padding-bottom:env(safe-area-inset-bottom); }
+  header { background:var(--yesil); color:#fff; padding:14px 16px; padding-top:calc(14px + env(safe-area-inset-top)); position:sticky; top:0; z-index:5; }
+  header h1 { margin:0; font-size:19px; }
+  header .alt { font-size:13px; opacity:.85; }
+  .gunler { display:flex; gap:8px; margin-top:10px; overflow-x:auto; }
+  .gunler button { flex:0 0 auto; background:rgba(255,255,255,.18); color:#fff; border-radius:99px; padding:6px 14px; min-height:36px; font-size:15px; }
+  .gunler button.secili { background:#fff; color:var(--yesil); font-weight:700; }
+  main { padding:12px; max-width:760px; margin:0 auto; }
+  .bos { text-align:center; color:var(--soluk); padding:40px 16px; }
+  details.konu { background:var(--kart); border:1px solid var(--cizgi); border-radius:14px; margin:0 0 12px; overflow:hidden; }
+  details.konu > summary { list-style:none; padding:14px; font-weight:700; cursor:pointer; display:flex; gap:10px; align-items:flex-start; }
+  details.konu > summary::-webkit-details-marker { display:none; }
+  .no { background:var(--yesil); color:#fff; border-radius:50%; min-width:28px; height:28px; display:grid; place-items:center; font-size:15px; }
+  .durum { margin-left:auto; font-size:12px; font-weight:600; padding:2px 8px; border-radius:99px; background:#eee; white-space:nowrap; }
+  .durum.yaptim { background:#d6ecd9; color:#1f5a30; } .durum.sonra { background:#fbe9c9; color:#8a5a00; } .durum.atla { background:#eadada; color:#7a3b3b; }
+  .icerik { padding:0 14px 14px; }
+  .neden { color:var(--soluk); font-size:15px; margin:0 0 10px; }
+  .uyari { background:#fdf0e3; border-left:4px solid var(--uyari); padding:8px 10px; border-radius:6px; font-size:14px; margin:8px 0; }
+  .blok { border-top:1px solid var(--cizgi); padding-top:10px; margin-top:12px; }
+  .blok h3 { margin:0 0 6px; font-size:15px; color:var(--yesil); display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  pre { white-space:pre-wrap; word-wrap:break-word; margin:0; font:15px/1.55 inherit; font-family:inherit; background:#faf6ec; padding:10px; border-radius:8px; border:1px solid var(--cizgi); }
+  button { font:inherit; font-size:14px; border:0; border-radius:8px; padding:7px 12px; background:var(--yesil); color:#fff; cursor:pointer; min-height:38px; }
+  button.ikinci { background:#e9e3d2; color:var(--yazi); }
+  button.tamam { background:#1f8a4c; }
+  .satirlar { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
+  ul.kaynak { margin:6px 0 0; padding-left:18px; font-size:14px; } ul.kaynak a { color:var(--yesil); }
+  .etiket { display:inline-block; background:#eee6d2; border-radius:99px; padding:2px 10px; font-size:13px; margin:2px 2px 2px 0; }
+  .toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:#222; color:#fff; padding:10px 18px; border-radius:99px; font-size:15px; opacity:0; transition:opacity .2s; pointer-events:none; z-index:9; }
+  .toast.goster { opacity:.95; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Kümesedair Sekreter</h1>
+  <div class="alt" id="alt">Yükleniyor…</div>
+  <div class="gunler" id="gunler" role="tablist" aria-label="Gün seç"></div>
+</header>
+<main id="ana"></main>
+<div class="toast" id="toast"></div>
+<script>
+const ana = document.getElementById('ana'), alt = document.getElementById('alt'), gunlerEl = document.getElementById('gunler'), toast = document.getElementById('toast');
+const DURUM_ADI = { yaptim: 'Yaptım', sonra: 'Sonra', atla: 'Atla' };
+const durumlar = JSON.parse(localStorage.getItem('sekreterDurum') || '{}');
+
+const kac = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+function bildir(m) { toast.textContent = m; toast.classList.add('goster'); setTimeout(() => toast.classList.remove('goster'), 1400); }
+async function kopyala(metin) {
+  try { await navigator.clipboard.writeText(metin); }
+  catch { const t = document.createElement('textarea'); t.value = metin; document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); }
+  bildir('Kopyalandı');
+}
+function kisaTarih(g) { return new Date(g + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' }); }
+function tarihYaz(g) { return new Date(g + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', weekday: 'long' }); }
+
+const kopyalanabilirler = [];
+function blok(baslik, metin, ek = '') {
+  if (!metin) return '';
+  kopyalanabilirler.push(metin);
+  const i = kopyalanabilirler.length - 1;
+  return `<div class="blok"><h3>${kac(baslik)}<button class="ikinci" data-k="${i}">Kopyala</button></h3>${ek}<pre>${kac(metin)}</pre></div>`;
+}
+
+function konuHtml(k, gun, n) {
+  const id = `${gun}#${n}`;
+  const d = durumlar[id];
+  const yt = k.youtube ?? {}, ig = k.instagram ?? {}, fb = k.facebook ?? {}, kapak = k.kapak ?? {};
+  const kaynak = (k.kaynaklar ?? []).map((s) => `<li><a href="${kac(s.url)}" target="_blank" rel="noopener noreferrer">${kac(s.ad || s.url)}</a></li>`).join('');
+  return `<details class="konu" ${n === 0 ? 'open' : ''}>
+    <summary><span class="no">${n + 1}</span><span>${kac(k.baslik)}</span><span class="durum ${d ?? ''}" data-id="${kac(id)}">${d ? DURUM_ADI[d] : ''}</span></summary>
+    <div class="icerik">
+      <p class="neden">${kac(k.neden_simdi)}</p>
+      ${k.hassas ? '<div class="uyari">Sağlık konusu: teşhis/tedavi yazma, veteriner hekime yönlendir. Kaynakları kendin doğrula.</div>' : ''}
+      ${(k.kontrol_et ?? []).length ? `<div class="uyari"><b>Kontrol et:</b><br>${k.kontrol_et.map(kac).join('<br>')}</div>` : ''}
+      ${blok('Shorts seslendirme' + (k.shorts?.sure ? ` · ${k.shorts.sure}` : ''), k.shorts?.seslendirme)}
+      ${k.yatay ? blok('Yatay video seslendirme' + (k.yatay.sure ? ` · ${k.yatay.sure}` : ''), k.yatay.seslendirme) : '<div class="blok"><h3>Yatay video metni</h3><p class="neden">Bu konu için yazılmadı. İstersen Claude\'dan iste.</p></div>'}
+      ${blok('Kapak yazısı', kapak.yazi)}
+      ${(kapak.promptlar ?? []).map((p, i) => blok(`Kapak görsel istemi ${i + 1}`, p)).join('')}
+      ${blok('YouTube başlık 1', yt.basliklar?.[0])}
+      ${blok('YouTube başlık 2', yt.basliklar?.[1])}
+      ${blok('YouTube açıklama', yt.aciklama)}
+      ${blok('YouTube etiketler', (yt.etiketler ?? []).join(', '))}
+      ${blok('Sabit yorum', yt.sabit_yorum)}
+      ${blok('Instagram / Reels açıklama', [ig.aciklama, (ig.hashtag ?? []).join(' ')].filter(Boolean).join('\n\n'))}
+      ${blok('Facebook açıklama', fb.aciklama)}
+      ${kaynak ? `<div class="blok"><h3>Kaynaklar</h3><ul class="kaynak">${kaynak}</ul></div>` : ''}
+      <div class="satirlar" data-id="${kac(id)}">
+        <button class="tamam" data-d="yaptim">Yaptım</button><button class="ikinci" data-d="sonra">Sonra</button><button class="ikinci" data-d="atla">Atla</button>
+      </div>
+    </div></details>`;
+}
+
+async function gunYukle(gun) {
+  alt.textContent = tarihYaz(gun);
+  kopyalanabilirler.length = 0;
+  try {
+    const r = await fetch(`data/paket/${gun}.json`, { cache: 'no-cache' });
+    if (!r.ok) throw new Error();
+    const p = await r.json();
+    ana.innerHTML = (p.konular ?? []).map((k, i) => konuHtml(k, gun, i)).join('') || '<p class="bos">Bu günün paketi boş.</p>';
+  } catch { ana.innerHTML = '<p class="bos">Bu günün paketi açılamadı.</p>'; }
+}
+
+ana.addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.k) return kopyala(kopyalanabilirler[+b.dataset.k]);
+  if (b.dataset.d) {
+    const id = b.closest('.satirlar').dataset.id;
+    durumlar[id] = b.dataset.d; localStorage.setItem('sekreterDurum', JSON.stringify(durumlar));
+    const r = document.querySelector(`.durum[data-id="${CSS.escape(id)}"]`);
+    r.textContent = DURUM_ADI[b.dataset.d]; r.className = `durum ${b.dataset.d}`; bildir(DURUM_ADI[b.dataset.d] + ' olarak işaretlendi');
+  }
+});
+
+(async function basla() {
+  try {
+    const { gunler } = await (await fetch('data/index.json', { cache: 'no-cache' })).json();
+    if (!gunler?.length) { alt.textContent = 'Henüz paket yok'; ana.innerHTML = '<p class="bos">İlk paket sabah hazırlanınca burada görünür.</p>'; return; }
+    const son = gunler.slice(0, 3);
+    gunlerEl.innerHTML = son.map((g) => `<button data-g="${g}" role="tab">${kisaTarih(g)}</button>`).join('');
+    const sec = (g) => { gunlerEl.querySelectorAll('button').forEach((b) => b.classList.toggle('secili', b.dataset.g === g)); gunYukle(g); };
+    gunlerEl.onclick = (e) => { const b = e.target.closest('button'); if (b) sec(b.dataset.g); };
+    sec(son[0]);
+  } catch { alt.textContent = 'Bağlantı yok'; ana.innerHTML = '<p class="bos">Veri alınamadı. İnternetini kontrol et.</p>'; }
+})();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>
