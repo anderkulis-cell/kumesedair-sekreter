@@ -1,0 +1,67 @@
+{
+  "tarih": "2026-12-19",
+  "model": "gemini-3.5-flash-lite",
+  "adaylar": [
+    {
+      "baslik": "Kışın Tavuklarda Su Donmasıyla Mücadele: Köy Usulü Pratik Yöntemler",
+      "neden_simdi": "Kış aylarında sulukların donması en sık karşılaşılan bakım sorunlarından biridir ve bu ayın odak konularındandır.",
+      "nis_uyumu": 10,
+      "talep_isareti": "Aylık kanal odak konusu ve kış mevsimi şartları",
+      "hassas": false,
+      "ozet": [
+        "Kış günlerinde suyun donması tavukların su tüketimini engeller.",
+        "Donan sular verim düşüklüğüne yol açabilir."
+      ],
+      "onerilen_aci": "Elektrikli ısıtıcı bulamayanlar için köy yerinde suluk donmasına karşı uygulanan pratik ve masrafsız önlemler.",
+      "kontrol_et": [
+        "Kullanılacak malzemelerin güvenliği köy şartlarında test edilmeli."
+      ],
+      "arama_ifadeleri": [
+        "suluk donması nasıl önlenir",
+        "tavuklarda kışın su ihtiyacı"
+      ],
+      "kaynaklar": []
+    },
+    {
+      "baslik": "Kışın Aydınlatma Programı ile Yumurta Verimi Nasıl Desteklenir?",
+      "neden_simdi": "Günlerin kısalmasıyla birlikte yumurta veriminde yaşanan düşüşü dengelemek için kış aydınlatması kritik önem taşır.",
+      "nis_uyumu": 10,
+      "talep_isareti": "Aylık kanal odak konusu ve arama önerilerindeki yumurtlama trendleri",
+      "hassas": false,
+      "ozet": [
+        "Kısa kış günleri tavukların yumurta verimini olumsuz etkileyebilir.",
+        "Doğru aydınlatma süresi verimi destekleyebilir."
+      ],
+      "onerilen_aci": "Kümeslerde aşırıya kaçmadan, hayvanın doğal dengesini bozmayan en ideal kış aydınlatma saati nasıl ayarlanır?",
+      "kontrol_et": [
+        "Aydınlatma için önerilen saat aralıkları kanalın genel diliyle uyumlu mu?"
+      ],
+      "arama_ifadeleri": [
+        "kışın aydınlatma programı",
+        "tavuklar neden yumurtlamaz"
+      ],
+      "kaynaklar": []
+    },
+    {
+      "baslik": "Kış Aylarında Tavukların Yem Tüketimi ve Vücut Isısını Koruma Yolları",
+      "neden_simdi": "Soğuk havada enerji ihtiyacı artan tavukların doğru beslenmesi bu ayın temel konuları arasındadır.",
+      "nis_uyumu": 9,
+      "talep_isareti": "Aylık kanal odak konusu ve arama verilerindeki yem aramaları",
+      "hassas": false,
+      "ozet": [
+        "Soğuk havalarda tavuklar vücut sıcaklıklarını korumak için daha fazla yem tüketir.",
+        "Doğru yemleme düzeni kış verimini korur."
+      ],
+      "onerilen_aci": "Kışın artan yem ihtiyacını ekonomik ve pratik şekilde karşılamanın köy usulü yolları.",
+      "kontrol_et": [
+        "Yem içerikleri genel besleme kurallarına uygun mu?"
+      ],
+      "arama_ifadeleri": [
+        "kışın tavuk yem tüketimi",
+        "tavuk yemi fiyatları"
+      ],
+      "kaynaklar": []
+    }
+  ],
+  "aramaKaynaklari": []
+}
