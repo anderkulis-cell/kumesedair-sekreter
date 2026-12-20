@@ -1,0 +1,27 @@
+{
+  "tarih": "2026-12-20",
+  "model": "gemini-3.5-flash-lite",
+  "adaylar": [
+    {
+      "baslik": "Kış Günlerinde Tavuklarda Doğal Enerji: Yem Tüketimi Neden Artar?",
+      "neden_simdi": "Kış aylarında tavukların vücut ısılarını korumak için daha fazla enerjiye ihtiyaç duyması ve arama motorlarında yem tüketimi konusunun öne çıkması.",
+      "nis_uyumu": 9,
+      "talep_isareti": "'tavuk yemi' arama önerisi (puan: 20) ve kış dönemi yemleme gereksinimi.",
+      "hassas": false,
+      "ozet": [
+        "Tavuklar soğuk havalarda vücut sıcaklıklarını sabitlemek için normalden daha fazla enerji harcar.",
+        "Kış aylarında yem tüketiminin artması doğal bir fizyolojik süreçtir."
+      ],
+      "onerilen_aci": "Soğukta artan yem tüketimini ekonomik ve doğal gıdalarla dengeleme yolları.",
+      "kontrol_et": [
+        "Kışın artan yem maliyetlerine karşı köy usulü ek gıda desteklerinin oranları."
+      ],
+      "arama_ifadeleri": [
+        "kışın tavuk yemi tüketimi",
+        "soğuk havalarda tavuk besleme"
+      ],
+      "kaynaklar": []
+    }
+  ],
+  "aramaKaynaklari": []
+}
