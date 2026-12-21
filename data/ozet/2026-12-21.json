@@ -1,0 +1,28 @@
+{
+  "tarih": "2026-12-21",
+  "model": "gemini-3.5-flash-lite",
+  "adaylar": [
+    {
+      "baslik": "Kışın Tavuklarda Su Donmasıyla Mücadele: Köy Usulü Pratik Yöntemler",
+      "neden_simdi": "Aralık ayının sert soğuklarında sulukların donması köylünün en büyük derdidir; hem güncel aramalarda hem de mevsimsel ihtiyaçlarda öne çıkmaktadır.",
+      "nis_uyumu": 10,
+      "talep_isareti": "'tavuklar', 'kümes', 'tavuk yemi' gibi temel arama önerileri ve kış mevsimi döngüsü.",
+      "hassas": false,
+      "ozet": [
+        "Kış günlerinde suyun donması tavukların su tüketimini ve dolayısıyla yumurta verimini doğrudan düşürür.",
+        "Köy yerinde sulukların donmasını önlemek için pratik ve masrafsız tedbirler almak mümkündür."
+      ],
+      "onerilen_aci": "Sırf teknolojik aletlere gerek kalmadan, dededen kalma köy usulü yöntemlerle sulukların donması nasıl engellenir?",
+      "kontrol_et": [
+        "Kullanılacak pratik malzemelerin tavuk sağlığına zarar verip vermediği kontrol edilmelidir."
+      ],
+      "arama_ifadeleri": [
+        "kışın suluk donması",
+        "tavuklarda su donması",
+        "kümes içi don önlemleri"
+      ],
+      "kaynaklar": []
+    }
+  ],
+  "aramaKaynaklari": []
+}
