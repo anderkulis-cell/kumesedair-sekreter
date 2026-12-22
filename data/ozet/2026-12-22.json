@@ -1,0 +1,36 @@
+{
+  "tarih": "2026-12-22",
+  "model": "gemini-3.5-flash-lite",
+  "adaylar": [
+    {
+      "baslik": "Kışın Sular Donmasın: Kümeslerde Pratik ve Güvenli Isıtma Yöntemleri",
+      "neden_simdi": "Mersin Çamlıyayla'da kümes ısıtma/kalorifer kazanından kaynaklı büyük bir kaza haberi güncel olarak yer alırken, kış mevsiminde donan suluklar ve ısıtma güvenliği köy yerinde en kritik gündemdir.",
+      "nis_uyumu": 10,
+      "talep_isareti": "Mersin'deki kazan patlaması haberleri ve suluk donması aramaları",
+      "hassas": false,
+      "ozet": [
+        "Kış aylarında kümes içi ısıtma ve suluk donmasıyla mücadelede açıkta alev veya kontrolsüz ısı kaynakları büyük yangın ve kaza riski taşır.",
+        "Köy yerinde sulukların donmasını önlerken elektrikli veya ısıtma sistemlerinin güvenliğine dikkat edilmelidir."
+      ],
+      "onerilen_aci": "Tehlikeli soba veya kazan yöntemleri yerine, kümes yangınlarına ve kazalarına yol açmayacak güvenli köy usulü suluk koruma ve yalıtım yöntemleri.",
+      "kontrol_et": [
+        "Kullanılacak alternatif suluk ısıtma yöntemlerinin yangın güvenliğine tam uyup uymadığı."
+      ],
+      "arama_ifadeleri": [
+        "suluk donması",
+        "kümes ısıtma güvenliği"
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Habertürk",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdXRIUC1TaWVOUG5xR2FtQWpKWlZneXQ1ZTdlRjlDUE4wTVVBamViXzlQZEZnbU9Ia21tYWZlSmxyWDYyWndKR0FoRUdGd2VMUXh3TFowM0RnS2YzX3FBX2xpR2p5U042TnBsTVNRdk9Dd0RQUHI0T1dWV2hpRHdaN1RIRHpwMG0ySWJYSEJPT3EwVFYzajc2enpmQXpnVUVIalZyNWhmZHJlYzNxYWdCc3YwSXZoZUNKYkdjcnpISnZsamdkN1E?oc=5"
+        },
+        {
+          "ad": "Akdeniz Gerçek",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ3NBQ0tEbHEyUnVpVkVGSWcxQWxyeDBFU0RSUzVRZ0JVbXJrblZvTFlMUExIeFNPbG53a2IzeFhISkpXNDExZXFpMUk0Q2pEYTNOd0dzcnpfV3AwMDJoSENJczY2eHI3R0hkSjhCVHMwbjZqcUhOamhSMEFoMDczSG93eVBBVWdINUZSM3ZSd3FvS005M0tIV1lLVl92WFh6VnByY0Y2S1VnNDhvdlhjQkVIOA?oc=5"
+        }
+      ]
+    }
+  ],
+  "aramaKaynaklari": []
+}
