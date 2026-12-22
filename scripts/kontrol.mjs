@@ -29,6 +29,9 @@ if (!Array.isArray(p.konular) || p.konular.length < 1) hata(0, 'konular', 'boş'
 // Yazım: "kümen/kümende/kümeni" hatalıdır (doğrusu kümesin, kümesinde, kümesini)
 { const t = JSON.stringify(p).match(/\bkümen\w*/gi); if (t) hata(0, 'yazım', `hatalı biçim: ${[...new Set(t)].join(', ')} (kümesin / kümesinde / kümesini yaz)`); }
 
+// Kullanıcı istemiyor: "Durun, ..." ile seyirciyi durdurma kalıbı
+if (/(^|[.?!…"]\s*|\\n)durun\s*[,.!]/iu.test(JSON.stringify(p))) hata(0, 'kalıp', '"Durun, ..." kalıbı yasak; cümleyi doğal konuşmayla yeniden yaz');
+
 (p.konular ?? []).forEach((k, i) => {
   const n = i + 1;
   const s = (k.shorts?.seslendirme ?? '').trim();

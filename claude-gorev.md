@@ -36,15 +36,15 @@ Bu depo Kümesedair (tavuk, civciv, kuluçka, kümes, kanatlı sağlığı) kana
 **ÖNCE `ornek-metin.md` dosyasını oku.** Kanal sahibinin beğendiği yatay metin budur; tonu, akışı ve ayrıntıyı ona göre kur. Önceki "kısa, kesik, her cümle ayrı satır" üslubu kullanıcının hoşuna gitmedi; bırak.
 
 **Ses (örnekten):**
-- Hitap "**siz**" (sen değil): "Yeni tavuk aldınız…", "Durun, sakın yapmayın.", "bakın", "unutmayın" yerine "dikkat edin". "Sen/sana/senin" kullanma.
+- Hitap "**siz**" (sen değil): "Yeni tavuk aldınız…", "bakın", "unutmayın" yerine "dikkat edin". "Sen/sana/senin" kullanma.
 - Birinci tekil, deneyimli kümes sahibi: "Ben bunu şöyle yapıyorum", "Benim yöntemim üç adımlı", "Bir şey daha söyleyeyim", "Toparlayayım". Kişisel iddia gerektiren her cümle ("ben çok gördüm", "ben X metre bırakıyorum") için `kontrol_et`e "Kendi deneyimine uyuyor mu, değiştir" notu ekle.
-- Akış: çarpıcı giriş (durdurucu uyarı) → vaat edilen düzen ("üç adımlı…", "şimdi tek tek anlatayım") → her adım ayrı paragraf ve somut ayrıntı (ne görürsünüz, ne yaparsınız, neden) → "Ama bazı durumlarda…" (ne zaman müdahale/ayırma/uzman) → yan konular ("Horoz konusu ayrı", "Yumurtaya dair") → "Toparlayayım" özeti → yorum sorusu.
+- Akış: ilgi çeken ama sakin bir giriş (tanıdık bir durum ya da soru) → vaat edilen düzen ("üç adımlı…", "şimdi tek tek anlatayım") → her adım ayrı paragraf ve somut ayrıntı (ne görürsünüz, ne yaparsınız, neden) → "Ama bazı durumlarda…" (ne zaman müdahale/ayırma/uzman) → yan konular ("Horoz konusu ayrı", "Yumurtaya dair") → "Toparlayayım" özeti → yorum sorusu.
 - Metin akıcı paragraflardan oluşur: 3-7 cümlelik paragraflar, boş satırla ayrılır. Madde işareti, başlık, `[0:00]` zaman damgası, `( … )` çekim notu, ünlem YOK. Seslendirme düz okunacak metindir.
 - Somut ayrıntı: hangi belirtiye bakılır, ne yapılır, ne kadar, hangi malzeme (kafes, tel bölme, lahana, buğday). "Önemlidir", "dikkat edilmelidir" gibi boş cümle yok.
 - Doğallık: kısa ve uzun cümleler karışık; "Çok bir şey gerekmez.", "Basit bir şey ama işe yarıyor." gibi kısa vurgular.
 - Sağlık: "ben veteriner değilim/teşhis koymam" kalıbını tekrar etme. Gerekirse düz cümle: "önce veterinere gösteriyorum."
 
-**Giriş (ilk 3 saniye):** Selamlama yok. Durduran tek cümle: "Durun, sakın yapmayın." tarzı uyarı, yaygın hata ya da sonu açık vaat. Vaat ettiğin sırayı videoda aynen izle ve sonda "Toparlayayım" ile karşıla.
+**Giriş (ilk 3 saniye):** Selamlama yok. Kümes sahibinin sohbete başladığı gibi: tanıdık bir sahne ("Sabah kümese girdiniz, yemlik bomboş."), bir soru, kendi gözlemi ("Kışın bana en çok bunu soruyorlar.") ya da düz bir bilgi. Üç konunun girişleri birbirinden farklı kurulsun; son 3 günün girişlerine de benzemesin.
 
 **Etkileşim (doğal, zorlama değil, her biri kısa):**
 - Shorts: sonda tek nefeslik: bir soru (yorum) + "beğen, kaydet, abone ol". Örnek: "Siz ne yapıyorsunuz? Yorumlara yazın, kaydedin, lazım olur."
@@ -81,6 +81,11 @@ Kanalın ve sahibinin hukuki/itibar riskini önlemek için şu konuları SEÇME 
 - Resmi açıklama **varsa**: `kaynaklar` listesine kurum adı + tam bağlantıyı (`ad`, `url`) yaz, metinde kurumu ve açıklamanın tarihini belirt ("… valiliğinin … tarihli açıklamasına göre"); açıklamada olmayan ayrıntı (sayı, bölge, süre) ekleme; YouTube açıklamasında "Kaynak: kurum adı – bağlantı" satırı olsun.
 - Haber içeren konuda `kaynak` alanı boş bırakılamaz. Konu genel bakım bilgisiyse (haber yok) açıklamaya "Kaynak: yetiştirici deneyimi ve genel bakım bilgisi" yaz.
 - `kontrol_et`e ayrıca: "Kaynak bağlantısını çekmeden önce bir kez aç ve metinle karşılaştır."
+
+## Kalıp söz tekrarı yasağı (kullanıcı özellikle istedi)
+- "Durun", "Durun, sakın yapmayın", "bir dakika", "sakın" ile seyirciyi durdurma kalıbı HİÇ kullanılmaz. Kümes sahibi bir şey anlatırken böyle konuşmaz.
+- Hiçbir kalıp cümle her metinde tekrar etmesin: "Şimdi tek tek anlatayım", "Bir şey daha söyleyeyim", "Toparlayayım" gibi geçişler bir pakette en fazla bir konuda geçsin; diğerlerinde başka, doğal bir geçiş kur ya da hiç geçiş cümlesi kullanma.
+- Örnek metinden üslubu al, cümlelerini kopyalama.
 
 ## Yazım denetimi
 "Kümende", "kümeni", "kümen" YAZMA; doğrusu "kümesinde", "kümesini", "kümesin". Aynı kalıp diğer eklerde de geçerli: "kümesi" + iyelik/hal eki (kümesine, kümesinden). Yazdıktan sonra metni bir kez okuyup ek hatalarını, birleşik/ayrı yazımı ve noktalama eksiklerini düzelt.

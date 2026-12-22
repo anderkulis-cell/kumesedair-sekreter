@@ -1,10 +1,10 @@
 # ÖRNEK YATAY SESLENDİRME METNİ (kullanıcının kendi metni — üslup ölçüsü)
 
-Bu, kanal sahibinin beğendiği metindir. Yeni metinlerin tonu, akışı ve ayrıntı düzeyi buna benzemeli. İçeriği kopyalama; yapıyı ve sesi al.
+Bu, kanal sahibinin beğendiği metindir. Yeni metinlerin tonu, akışı ve ayrıntı düzeyi buna benzemeli. İçeriği ve cümleleri kopyalama; yapıyı ve sesi al. Özellikle "Durun, sakın yapmayın" kalıbını KULLANMA.
 
 ---
 
-Yeni bir tavuk aldınız, eve getirdiniz ve hemen kümese salmak istiyorsunuz. Durun, sakın yapmayın. Ben bu hatayı çok gördüm. Yeni gelen tavuk ya kümese bir hastalık getiriyor ya da sürü onu ilk gün didik didik ediyor. Benim yöntemim üç adımlı. Önce yeni tavuğu otuz gün ayrı tutuyorum. Sonra bir hafta tel arkasından birbirlerini görmelerini sağlıyorum. En son da akşam karanlığında onu tüneğe, diğerlerinin yanına koyuyorum. Şimdi bunları tek tek anlatayım.
+Yeni bir tavuk aldınız, eve getirdiniz ve hemen kümese salmak istiyorsunuz. Ben bu hatayı çok gördüm. Yeni gelen tavuk ya kümese bir hastalık getiriyor ya da sürü onu ilk gün didik didik ediyor. Benim yöntemim üç adımlı. Önce yeni tavuğu otuz gün ayrı tutuyorum. Sonra bir hafta tel arkasından birbirlerini görmelerini sağlıyorum. En son da akşam karanlığında onu tüneğe, diğerlerinin yanına koyuyorum. Şimdi bunları tek tek anlatayım.
 
 İlk iş karantina. Pazardan da alsanız, komşudan da alsanız, tavuğun dışı sağlam görünür ama içinde ne taşıdığını bilemezsiniz. Bazı hastalıklar birkaç günde belli olur, bazıları iki üç hafta sonra ortaya çıkar. O yüzden ben yeni gelen tavuğu en az iki hafta, imkânım varsa otuz gün ayrı tutuyorum. Yerini de kümesten uzak seçiyorum, en az on on beş metre uzak olsun. Çok bir şey gerekmez. Bir kafes, ahırın boş bir köşesi ya da tel çektiğiniz küçük bir bölme yeter.
 
