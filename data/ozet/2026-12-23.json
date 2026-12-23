@@ -1,0 +1,32 @@
+{
+  "tarih": "2026-12-23",
+  "model": "gemini-3.5-flash-lite",
+  "adaylar": [
+    {
+      "baslik": "Kışın Tavuklarda Yem Çeşitliliği ve Enerji Dengesi",
+      "neden_simdi": "Aralık ayının sonuna gelirken, artan yem maliyetleri ve kış soğuklarında tavukların enerji ihtiyacı üreticiler tarafından yoğun şekilde araştırılıyor.",
+      "nis_uyumu": 9,
+      "talep_isareti": "Yem maliyeti ve kışın artan yem tüketimi arama önerileri.",
+      "hassas": false,
+      "ozet": [
+        "Kış aylarında tavukların vücut ısısını korumak için enerji ihtiyacı artar.",
+        "Yem maliyetlerinin kârlılığı etkilediği bu dönemde dengeli besleme önemlidir."
+      ],
+      "onerilen_aci": "Maliyeti artırmadan kış şartlarında doğal yollarla enerji veren yemleme pratikleri.",
+      "kontrol_et": [
+        "Kış aylarında enerji veren alternatif katkı oranları."
+      ],
+      "arama_ifadeleri": [
+        "kışın tavuk yemi",
+        "tavuklarda yem tüketimi artışı"
+      ],
+      "kaynaklar": [
+        {
+          "ad": "agronews.com.tr",
+          "url": "https://news.google.com/rss/articles/CBMminAFBVV95cUxNQ1dKS2NndzZBZWNPVFRzVXVCMjV4V0RIQXpqV2hiRllPVHo1bHdFdjg1VGxWbHZMX1R5MTZMN29BM19ES29neDgyQVpQSG56MFI3UmdNTWtFZDk5U3Z4VUdjNC05dVdxNmx6Z0ZidFVoTkR2eElpNGVrbTNpZ2VIeGpjZ1ZwVV9SSE8wYmJBaEMyUzdBYl9pa2lhYW4?oc=5"
+        }
+      ]
+    }
+  ],
+  "aramaKaynaklari": []
+}
