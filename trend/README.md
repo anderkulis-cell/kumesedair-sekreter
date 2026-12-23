@@ -14,3 +14,11 @@
 - Başkalarının verisi 30 gün sonra silinir (`eski_verileri_sil`), kendi kanalınız korunur.
 - Gizli anahtar yalnızca `.env` ve GitHub Secrets'ta durur; web sayfasına konmaz.
 - Kaldırma: `trend/`, `web/trend/` ve `.github/workflows/trend.yml` silinir.
+
+## Ekran (aşama 1b): web/trend
+1. Supabase → Authentication → Users → Add user: kendi e-posta ve şifreniz.
+2. SQL Editor'da `db/migrations/002_ekran.sql` çalıştır (o anki kullanıcıya okuma izni verir).
+3. API Keys sayfasındaki **publishable** anahtarı `web/trend/ayar.mjs` içine yaz.
+4. GitHub'a `web/` ve `trend/` yükle. Adres: .../kumesedair-sekreter/trend/
+- Deneme görünümü: `trend/?ornek`
+- Çarpan ve hız hesaplarını kapatmak: `ayar.mjs` → `HESAPLANAN_METRIKLER = false`.
