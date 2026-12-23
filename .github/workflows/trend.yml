@@ -1,0 +1,46 @@
+name: Trend taraması
+on:
+  schedule:
+    - cron: '41 */6 * * *'   # 6 saatte bir; GitHub gecikebilir, hız gerçek kayıt saatinden hesaplanır
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: trend
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test trend/tests/trend.test.mjs
+      - run: node trend/topla.mjs
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+name: Trend taraması
+on:
+  schedule:
+    - cron: '41 */6 * * *'   # 6 saatte bir; GitHub gecikebilir, hız gerçek kayıt saatinden hesaplanır
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: trend
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test trend/tests/trend.test.mjs
+      - run: node trend/topla.mjs
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
