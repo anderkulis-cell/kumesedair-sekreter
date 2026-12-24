@@ -1,0 +1,83 @@
+{
+  "tarih": "2026-12-24",
+  "model": "gemini-3.5-flash-lite",
+  "adaylar": [
+    {
+      "baslik": "Yumurta Fiyatları Neden Yükseliyor? Kışın Üretim ve Maliyet Dengesi",
+      "neden_simdi": "Aralık ayı boyunca haberlerde yumurta fiyatlarındaki artış ve yem maliyetlerinin kârlılığa etkisi sıkça konuşuluyor.",
+      "nis_uyumu": 9,
+      "talep_isareti": "Ekonomim, Karar ve Bursada Bugün haberlerindeki yumurta fiyatı artış haberleri.",
+      "hassas": false,
+      "ozet": [
+        "Yumurta fiyatlarında son haftalarda kesintisiz bir yükseliş yaşanıyor.",
+        "Yem maliyetleri kış döneminde üreticinin masraflarını artırıyor.",
+        "Kış aylarında tavukların enerji ihtiyacı ve yem tüketimi doğal olarak artış gösteriyor."
+      ],
+      "onerilen_aci": "Tüketici gözünden ziyade köydeki üreticinin kış maliyetleri ve yem tüketimi dengesi üzerinden samimi bir bakış açısı sunmak.",
+      "kontrol_et": [
+        "Aralık ayı ortalama yem fiyatlarındaki değişim oranı nedir?"
+      ],
+      "arama_ifadeleri": [
+        "kışın yem maliyeti",
+        "yumurta fiyatları artış nedeni"
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Ekonomim",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQel9JTEtuMmQzbUdkUWIxakdOTkJMZE92cXl5QUNwdy1nWjRtejQ0X2V0bjdCb1hHS0UyMTVWcWhFYjVmczNIRWh2cndPekYzaUNBM2tySkQ0YlRUMXV4LWJ6anZsd1hYaWNtSVRTNjJUa2h2ZnlIWEs3Mko2SXgyY1V0Y3hmdWU2b2ZnOC12dWI2VzJRdF8yd0c3RF8xZTIz?oc=5"
+        }
+      ]
+    },
+    {
+      "baslik": "Köy Yumurtası ve Gezen Tavuk İfadelerinde Yeni Dönem",
+      "neden_simdi": "Güncel ekonomi haberlerinde köy yumurtası ve gezen tavuk etiketleri konusunda yeni düzenlemelerin başladığı belirtiliyor.",
+      "nis_uyumu": 8,
+      "talep_isareti": "Ekonomi Ankara ve Samsun Haber kaynaklı yumurta sektörü düzenleme haberleri.",
+      "hassas": false,
+      "ozet": [
+        "Yumurta satışlarında etiketleme ve tanımlarla ilgili yeni bir döneme giriliyor.",
+        "Köy yumurtası ve gezen tavuk ibarelerinin kullanımında yeni kurallar uygulanıyor."
+      ],
+      "onerilen_aci": "Kendi küçük kümesinden yumurta satan köy üreticisinin bu yeni etiket ve tanım düzenlemelerine nasıl dikkat etmesi gerektiği.",
+      "kontrol_et": [
+        "Yeni yönetmeliğin küçük üreticilere doğrudan etkisi nedir?"
+      ],
+      "arama_ifadeleri": [
+        "köy yumurtası yeni dönem",
+        "gezen tavuk etiketi düzenlemesi"
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Ekonomi Ankara",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZkRHajRIb3dpb1AwZ3BaT01LOFBpTGo2Z3VmYkJPbzJHRUFyazdIYnV2b1ZqTmxYdkM4eE96dkQyeWdVZEliZTNtRnRoYWxaVmZsekFXSG1IVHlBdWpDQTVubzhZaUxpaHFuVTNNbkJPc0NKOUVRM3pBbTlnYjBxdm1KdFhqVENKMDZfcGtJaG1rNFA3czZZLWZPeGgzSkxiRmZVQUVyYno5VXo5dFRvcUpsMmFzTVc4MmRkS2NB?oc=5"
+        }
+      ]
+    },
+    {
+      "baslik": "Kış Günlerinde Civciv Çizimleri ve Çocuklarla Kümes Uğraşları",
+      "neden_simdi": "Arama trendlerinde 'civciv çizimi' ve çocuklara yönelik kümes içeriklerine küçük bir ilgi olduğu görülüyor.",
+      "nis_uyumu": 7,
+      "talep_isareti": "Google arama önerilerindeki civciv çizimi ve 3. sınıf kümes dostları aramaları.",
+      "hassas": false,
+      "ozet": [
+        "Kış günlerinde evde vakit geçiren çocuklar için kümes ve civciv temalı etkinlikler ilgi görüyor.",
+        "Köylerde çocukların kümes hayvanlarıyla ilk tanışması ve sorumluluk bilinci kazandırılması geleneksel bir alışkanlıktır."
+      ],
+      "onerilen_aci": "Kışın ev içinde çocuklarla yapılabilecek keyifli civciv çizimleri ve küçük yaşta kümes sevgisi aşılamanın neşeli yolları (hafif ve keyifli içerik).",
+      "kontrol_et": [
+        "İlkokul müfredatındaki kümes konuları ile köy hayatı nasıl bağdaştırılabilir?"
+      ],
+      "arama_ifadeleri": [
+        "civciv çizimi nasıl yapılır",
+        "çocuklar için kümes hayvanları"
+      ],
+      "kaynaklar": [
+        {
+          "ad": "AKŞAM",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUjJuUVdHUEZrbVhkM2lybGVPNTlPZEEtcUZrM2IydEg3aV9qYkQzV2taNkpYb0pxSmlCb1NGNlY3djlOM2pubEpwYTc4UDhuMmpiZXJxb0hUYlV3WkIycVRRdFdka010WnN6SDNKSXdsNUN1MkdPVS0wTF9UT0pnbkpJaWphZ2NPSVlrTjJLV3FqMnBSa185NHRPRVdoOURMLUFYSGtpSW5XQ3RYa0dsWmMyeTdOeXNqbHVQX1J5TjFXZDlhamNSWUV0NNIBywFBVV95cUxQUjJuUVdHUEZrbVhkM2lybGVPNTlPZEEtcUZrM2IydEg3aV9qYkQzV2taNkpYb0pxSmlCb1NGNlY3djlOM2pubEpwYTc4UDhuMmpiZXJxb0hUYlV3WkIycVRRdFdka010WnN6SDNKSXdsNUN1MkdPVS0wTF9UT0pnbkpJaWphZ2NPSVlrTjJLV3FqMnBSa185NHRPRVdoOURMLUFYSGtpSW5XQ3RYa0dsWmMyeTdOeXNqbHVQX1J5TjFXZDlhamNSWUV0NA?oc=5"
+        }
+      ]
+    }
+  ],
+  "aramaKaynaklari": []
+}
