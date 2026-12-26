@@ -1,0 +1,100 @@
+{
+  "tarih": "2026-12-26",
+  "model": "gemini-3.5-flash-lite",
+  "adaylar": [
+    {
+      "baslik": "Yumurta Fiyatları Neden Yükseliyor? Üretici Gözüyle Maliyet ve Verim Dengesi",
+      "neden_simdi": "Kış aylarında yumurta fiyatlarının artması ve pazar raflarındaki değişimler haberlerde ve aramalarda sıkça yer alıyor.",
+      "nis_uyumu": 9,
+      "talep_isareti": "Yumurta fiyatları üç haftadır aralıksız yükseliyor haberleri ve arama trendleri",
+      "hassas": false,
+      "ozet": [
+        "Yumurta fiyatlarında son haftalarda artış yaşandığı haberlere yansımaktadır.",
+        "Kış döneminde tavukların yumurta veriminde mevsimsel yavaşlamalar görülebilmektedir.",
+        "Üreticiler kış aylarında artan yem ve bakım maliyetleriyle karşılaşmaktadır."
+      ],
+      "onerilen_aci": "Haberlerdeki fiyat artışlarının arka planını, köydeki üreticinin kış masrafları ve düşen verim gerçeğiyle samimi bir dille açıklamak.",
+      "kontrol_et": [
+        "Yerel marketlerdeki güncel 30'lu yumurta fiyat aralığı nedir?"
+      ],
+      "arama_ifadeleri": [
+        "yumurta fiyatları neden artıyor",
+        "kışın yumurta verimi neden düşer"
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Yumurta fiyatlarında üç haftalık kesintisiz yükseliş - Ekonomim",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQel9JTEtuMmQzbUdkUWIxakdOTkJMZE92cXl5QUNwdy1nWjRtejQ0X2V0bjdCb1hHS0UyMTVWcWhFYjVmczNIRWh2cndPekYzaUNBM2tySkQ0YlRUMXV4LWJ6anZsd1hYaWNtSVRTNjJUa2h2ZnlIWEs3Mko2SXgyY1V0Y3hmdWU2b2ZnOC12dWI2VzJRdF8yd0c3RF8xZTIz?oc=5"
+        },
+        {
+          "b": "Yumurta fiyatları durmuyor - Yeni Asya",
+          "k": "Yeni Asya",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyelZEM2Y1Q1B1YnNRQkdFLTc0SlRvVUc4bDVnOGdOUjA0MDk3b1NQYkkxLVlGQ1ozdlMtem1zaEFPLXdTZmFOQkQ5N1U4Z2p1NzRRdWVEbXV6LUJVWERId0F4bk5ra2JIOWZYRTluVnY2TzRQbzVHLQ?oc=5"
+        }
+      ]
+    },
+    {
+      "baslik": "Kışın Tavuklarda Su Donmasıyla Mücadele: Köy Usulü Pratik Yöntemler",
+      "neden_simdi": "Aralık ayının son günlerinde düşen hava sıcaklıkları kümeslerde su kaynaklarının donma riskini artırıyor.",
+      "nis_uyumu": 10,
+      "talep_isareti": "Konya hava durumu aramaları ve kış mevsimi su donması konuları",
+      "hassas": false,
+      "ozet": [
+        "Kış soğuklarında kümeslerde sulukların donması sık karşılaşılan bir durumdur.",
+        "Tavukların gün boyu temiz ve donmamış suya erişmesi yumurta verimi için önemlidir.",
+        "Köy yerinde sulukların buz tutmasını engellemek için pratik tedbirler alınır."
+      ],
+      "onerilen_aci": "Sabit ısıtıcılar yerine tamamen köy usulü, masrafsız ve güvenli su donması önleme pratiklerini paylaşmak.",
+      "kontrol_et": [
+        "Dondurucu soğuklarda su kaplarına konabilecek en güvenli doğal materyaller nelerdir?"
+      ],
+      "arama_ifadeleri": [
+        "tavuk sulukları donmasın diye ne yapılır",
+        "kışın kümes suyu ısıtma"
+      ],
+      "kaynaklar": []
+    },
+    {
+      "baslik": "Kışın Kümeste Havalandırma ve Yalıtım Dengesi: Nem Nasıl Önlenir?",
+      "neden_simdi": "Kış aylarında kümeleri sımsıkı kapatıp havalandırmamak içeride nem birikmesine yol açar.",
+      "nis_uyumu": 10,
+      "talep_isareti": "Kış mevsimi kümes yalıtımı ve havalandırma dengesi ayın temel konuları arasında",
+      "hassas": false,
+      "ozet": [
+        "Kışın soğuktan korumak için kümes pencerelerini tamamen kapatmak içeride nem ve amonyak birikmesine neden olabilir.",
+        "Kümes içerisindeki aşırı nem kanatlı sağlığını olumsuz etkileyebilir.",
+        "Doğru yalıtım ile hafif bir hava akımı dengede tutulmalıdır."
+      ],
+      "onerilen_aci": "Kümesi havasız bırakmadan, tavukları üşütmeden ideal havalandırma yapmanın püf noktalarını anlatmak.",
+      "kontrol_et": [
+        "Kümes içerisindeki nem oranının ideal seviyesi nedir?"
+      ],
+      "arama_ifadeleri": [
+        "kışın kümes havalandırması nasıl yapılır",
+        "kümes yalıtımı nem önleme"
+      ],
+      "kaynaklar": []
+    },
+    {
+      "baslik": "Kış Günlerinde Tavuklar İçin Ilık Su ve Doğal Katkı Pratikleri",
+      "neden_simdi": "Kış soğuklarında tavukların vücut ısısını korumak için suya ve yeme özen göstermek gerekir.",
+      "nis_uyumu": 9,
+      "talep_isareti": "Kışın su ve yem tüketimi ile ilgili arama eğilimleri",
+      "hassas": false,
+      "ozet": [
+        "Kış günlerinde verilen ılık su tavukların vücut ısısını dengede tutmasına yardımcı olabilir.",
+        "Su tüketimi tavukların yemden yararlanmasını ve yumurtlama düzenini etkiler."
+      ],
+      "onerilen_aci": "Kış sabahlarında ılık su vermenin ve suya katılabilecek doğal köy pratiklerinin faydalarını samimi bir dille aktarmak.",
+      "kontrol_et": [
+        "Tavukların içme suyu sıcaklığı en az kaç derece olmalıdır?"
+      ],
+      "arama_ifadeleri": [
+        "kışın tavuklara ılık su vermek",
+        "tavuklar kışın ne kadar su içer"
+      ],
+      "kaynaklar": []
+    }
+  ],
+  "aramaKaynaklari": []
+}
