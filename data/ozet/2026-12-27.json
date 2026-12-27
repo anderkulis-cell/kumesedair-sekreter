@@ -1,0 +1,32 @@
+{
+  "tarih": "2026-12-27",
+  "model": "gemini-3.5-flash-lite",
+  "adaylar": [
+    {
+      "baslik": "Sivas Suşehri’nde Yaşam Savaşı Veren Civcivi Kurtaran Nebahat Teyze’nin Yöntemi",
+      "neden_simdi": "Kış günlerinde civcivlerin üşüme riskinin artması ve basında yer alan ilham verici sıcak bir haber.",
+      "nis_uyumu": 9,
+      "talep_isareti": "Haberler verisindeki Sivas Suşehri'ndeki civciv haberi ve aramalardaki 'civciv' yoğunluğu",
+      "hassas": false,
+      "ozet": [
+        "Sivas Suşehri'nde soğuktan etkilenen bir civciv vatandaş tarafından hayata döndürüldü.",
+        "Kış aylarında yeni çıkan veya üşüyen civcivlerin sıcak tutulması hayati önem taşır."
+      ],
+      "onerilen_aci": "Haberdeki sıcak hikayeden yola çıkarak kış mevsiminde evde veya kümes köşesinde üşüyen civciflere nasıl yaklaşılmalı, köy usulü sıcak tutma pratikleri.",
+      "kontrol_et": [
+        "Haberdeki uygulama birebir veteriner tavsiyesi olarak sunulmamalı, sadece ilham verici bir kurtarma öyküsü olarak ele alınmalı."
+      ],
+      "arama_ifadeleri": [
+        "civciv bakımı kışın",
+        "üşüyen civciv nasıl ısıtılır"
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Mersin Haber / İhlas Haber Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOUs2TVlLVnVlSnoxZWp1RHZLRF9ZNDVwcXpDN2g5dG5YYmpQMXlDODNfenZBZWctMXV3RW9YanR6Mm43N3lNM3FyTjJ0MzVzWURuajNkZUNkVWFORzVnV1M3b01TRS1oSjdLSGdlRFJYYzVQajZLZ1Z0NDFLRFpHRGxMRm9QUWdORFFTTVNNbjhSZ0UwV3dNcTcwZHVpeVAtb0hleFVwdWZNVGFMQzhXOHEzR3RQZ9IBV0FVX3lxTFBNWVN1QXp3Uy1YaW1JOE5ZdldGdkNTVEhhSm0yRHc1YmQ2Uzc4MUo3b19CdHIzdkJOSGQ3VkI3ZTc1Q0RfeDgtcl80WkpuWDRweG4yLVJQTQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "aramaKaynaklari": []
+}
