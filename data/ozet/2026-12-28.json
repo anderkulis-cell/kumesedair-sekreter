@@ -1,0 +1,40 @@
+{
+  "tarih": "2026-12-28",
+  "model": "gemini-3.5-flash-lite",
+  "adaylar": [
+    {
+      "baslik": "Yumurta Fiyatları Neden Yükseldi? Üretici Gözüyle Kış Maliyetleri",
+      "neden_simdi": "Kış aylarında artan yem tüketimi ve düşen verimle birlikte yumurta fiyatlarının yükselmesi (30'lu kolinin 160 TL'yi aşması) köylünün ve üreticinin gündeminde.",
+      "nis_uyumu": 9,
+      "talep_isareti": "Yumurta fiyatları yükseldi! 30'lu koli 160 lirayı aştı - Haber 500 (Haberler) ve arama trendleri",
+      "hassas": false,
+      "ozet": [
+        "Piyasadaki koli fiyatları artış gösterdi.",
+        "Kış döneminde tavukların enerji ihtiyacı ve yem maliyetleri yükseliyor."
+      ],
+      "onerilen_aci": "Haberlerdeki fiyat artışlarını tüketici değil, kış şartlarında artan masraflar ve üretici maliyetleri penceresinden samimi bir dille ele almak.",
+      "kontrol_et": [
+        "Güncel koli fiyatlarının bölgesel değişimi"
+      ],
+      "arama_ifadeleri": [
+        "yumurta fiyatları kışın neden artar",
+        "tavuk yemi maliyetleri"
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Haber 500",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX1U0NGN5N3ZoV003MkRDaGY2YzZnU1FwS196dW1oLUNocDBHQ0g2QkJ0NE1hYWZwYWZXcEtiTEx0bFdPeWlLVVhiLWZ2QTVqZllyR01MZ2xLZU1WOUtiVXpkVXBFU3dXeW4ybEZaaGJhU2RIcTc2eHl3VlVCYk9pVjdDOA?oc=5"
+        },
+        {
+          "ad": "Yeni Şafak",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeWQ3cTRoYmNQVFd1YXFqZ2lOVVdQRXJhQ3ppR2JZMlcwakF2a2ZyblNKQmNLWGpZbnl1MDVtdlFzR3lhblZEUkFZM3V2TzZlc1VoeUczZU1lWE1FYWtKWGxwb1JLS0pMVml4OXVFUFdTSFRkbXhVUVRhWTRONkF1M2IxVmc?oc=5"
+        },
+        {
+          "ad": "Kütahya'nın Sesi Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNzhncTFnUjg2V0pEcFF3MXR5WW9VU0kwSVRjQXNXNmlUMWE3eFNYUnJlWFJLU2NHNnhNNXNOSzRtZkdMdEFwQ0h0dXo1NjE0RnI2a05HQ1hRUWk1RXZFZExfMmJzTTZpM25IeC1fd0pUY3kyTnFxSWpQWkVLR01IVnhNdXlPbmlSTmpLNmtZdUxZQjdiMndzRW5hSVFfNUJSd3FwVW5zdUFhaF9wdUJfcnd5MDA4emt1NXRKRFd5QTgxMkk10gHKAUFVX3lxTE1BTjlJeV9TQm1wYzIyRjVYUWFiU0dSdVZ4NGRqendfWHVzU1F0VkdwSzcwZkdMd1VvMG1rblU1dS1sbVN4Qi1MTDlCcTNEdzJHZkZSdm5hODdxUGRxRWlISy1tUDVqb0VjSzR5OVlqXzJqR3dMM05yYUhVdUozSE9xRjYtVDl2d09QZjJRMlVHckJVYnQtTjZpMjRYbWFicFlyVEotMm1sTlN1TzJmX2N2NXBDWVBUaGF5RElDU1A2VXJBUDZKYmRmZXc?oc=5"
+        }
+      ]
+    }
+  ],
+  "aramaKaynaklari": []
+}
