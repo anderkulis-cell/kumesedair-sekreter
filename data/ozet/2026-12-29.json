@@ -1,0 +1,74 @@
+{
+  "tarih": "2026-12-29",
+  "model": "gemini-3.5-flash-lite",
+  "adaylar": [
+    {
+      "baslik": "Yumurta Fiyatları Neden Yükseliyor? Üretici Gözüyle Kış Maliyetleri ve Yem Dengesi",
+      "neden_simdi": "Haberlerde yumurta fiyatlarının 160-189 TL bandını aştığı konuşulurken, takipçilerimize maliyetlerin arkasındaki gerçekleri samimi bir köy diliyle anlatma zamanı.",
+      "nis_uyumu": 9,
+      "talep_isareti": "Haber 500 ve Haber Önses yumurta fiyatı artış haberleri, arama trendlerinde yumurta fiyatları aramaları",
+      "hassas": false,
+      "ozet": [
+        "Piyasada koli fiyatlarının yükseldiği haberlere yansımıştır.",
+        "Kış aylarında artan yem tüketimi maliyetleri doğrudan etkilemektedir."
+      ],
+      "onerilen_aci": "Tüketici gözünden değil, kümes sahibinin cebinden kış maliyetlerini ve yem artışının nedenlerini konuşalım.",
+      "kontrol_et": [
+        "Haberlerde geçen güncel fiyat aralıklarının yerel pazarlarla uyumu."
+      ],
+      "arama_ifadeleri": [
+        "yumurta fiyatları neden yükseliyor",
+        "kışın yumurta maliyetleri"
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Haber 500",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX1U0NGN5N3ZoV003MkRDaGY2YzZnU1FwS196dW1oLUNocDBHQ0g2QkJ0NE1hYWZwYWZXcEtiTEx0bFdPeWlLVVhiLWZ2QTVqZllyR01MZ2xLZU1WOUtiVXpkVXBFU3dXeW4ybEZaaGJhU2RIcTc2eHl3VlVCYk9pVjdDOA?oc=5"
+        },
+        {
+          "ad": "Haber Önses",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVd3V0wzRzhMQTdudGY0dktkcDIxRGhEXzN6REVHVFlnQnpWTkhiX0t4WWdvQnNfYU5hMEVUSTcwaWxVaERxd0Y3ZmpObkpNV0xVSXJnSlZoc2o4QVRQMHjjLUZBamtfZjh2bmNEWkc3VTdCemVEU2o0TVcxQkZ0UllOb2dXSld4RVE?oc=5"
+        }
+      ]
+    },
+    {
+      "baslik": "Kışın Yumurta Verimini Destekleyen Doğal Aydınlatma Taktikleri",
+      "neden_simdi": "Kış günlerinde kısalan gündüz süreleri yumurta verimini düşürürken, doğru aydınlatma ile tavukların doğal dengesini bozmadan nasıl verim alınacağını ele alıyoruz.",
+      "nis_uyumu": 10,
+      "talep_isareti": "Arama önerilerinde yumurta tavuğu ve kış aydınlatma aramalarının sürekliliği",
+      "hassas": false,
+      "ozet": [
+        "Kış aylarında gün ışığının azalması tavukların yumurtlama süresini etkiler."
+      ],
+      "onerilen_aci": "Elektrik faturasını kabartmadan, köy usulü tasarruflu ve tavuğu yormayan lamba yerleşimi nasıl yapılır?",
+      "kontrol_et": [
+        "Aydınlatma saatlerinin hayvan refahına uygunluk sınırları."
+      ],
+      "arama_ifadeleri": [
+        "kışın aydınlatma programı",
+        "yumurta verimi aydınlatma"
+      ],
+      "kaynaklar": []
+    },
+    {
+      "baslik": "Kümeste Su Donmasına Karşı Pratik Köy Çözümleri",
+      "neden_simdi": "Aralık ayının sonuna gelirken artan gece soğuklarında sulukların donması kümes sahiplerinin en sık yaşadığı günlük sorunlardan biridir.",
+      "nis_uyumu": 10,
+      "talep_isareti": "Arama önerilerinde su donması ve suluklarla ilgili geçmiş ilgi yoğunluğu",
+      "hassas": false,
+      "ozet": [
+        "Suların donması kışın kanatlı bakımında en temel zorluklardandır."
+      ],
+      "onerilen_aci": "Ekstra masraf yapmadan, evdeki malzemelerle sulukların donması nasıl engellenir?",
+      "kontrol_et": [
+        "Kullanılacak yalıtım malzemelerinin tavuklar tarafından gagalanma riskine karşı güvenliği."
+      ],
+      "arama_ifadeleri": [
+        "suluk donmasına karşı önlemler",
+        "kışın sular donmasın"
+      ],
+      "kaynaklar": []
+    }
+  ],
+  "aramaKaynaklari": []
+}
